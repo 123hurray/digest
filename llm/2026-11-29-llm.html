@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>最便宜的 AI 识字老师，偏偏在最需要它的语言上最差</title>
+<style>
+body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; line-height: 1.9; color: #222; margin: 0; padding: 0; background: #fafafa; }
+main { max-width: 720px; margin: 0 auto; padding: 24px 20px 60px; background: #fff; }
+h1 { font-size: 1.5rem; line-height: 1.5; }
+h2 { font-size: 1.2rem; margin-top: 2em; border-left: 4px solid #1a73e8; padding-left: 10px; }
+img { max-width: 100%; }
+ul, ol { padding-left: 1.2em; margin: 0.8em 0; }
+li { margin-bottom: 0.5em; }
+.meta { color: #888; font-size: 0.85rem; }
+a { color: #1a73e8; }
+</style>
+</head>
+<body>
+<main>
+<h1>最便宜的 AI 识字老师，偏偏在最需要它的语言上最差</h1>
+<p>在肯尼亚的小学课堂上，老师教孩子认字用的语言是斯瓦希里语。AI 识字助手如果要进这样的课堂，得先过一关：它自己懂不懂斯瓦希里语的拼读、构词与语法。过去衡量大模型语言能力的基准大多围着英语转，低资源语言的识字教学到底缺什么，一直没有一把现成的尺子。一个团队这次把尺子做了出来，题目取自肯尼亚与英国真实的课程文件、教师手册和学生课本。</p>
+<p>这套基准叫语言知识基准，题目按九个语言学领域乘以七个年级排成一张固定的网格，覆盖从字母到句法的识字教学基础。题目由大模型按流程批量生成，再按项目反应理论的思路筛选，最后由专家逐题审定。团队用它出了两套卷子，斯瓦希里语 135 道题，英语 137 道题，分别测了 121 个与 119 个模型。</p>
+<p>结果分化得很厉害。最前沿的模型两种语言都超过了 90 分，表现相当稳，但模型越小越便宜，分数掉得越快，而且在斯瓦希里语上掉得更狠。参数不到一百亿的模型里，成绩最好的两款在英语上拿到 91.7% 与 73.0%，换到斯瓦希里语只剩 51.9% 与 40.7%。能装进手机和平板、在教室里真正跑得起来的模型，平均分英语 47%，斯瓦希里语只有 24%。</p>
+<p>这个落差指向一个很实际的矛盾。低资源地区的课堂最需要便宜又能本地部署的 AI 老师，偏偏这些模型在当地语言上最弱。基准的作者把话说得很直白：最适合低资源课堂的模型，在它要服务的语言上能力最差。他们放出了每种语言 20 道样题、全部流程提示词、开源代码与公开排行榜，这套基准只是三级评估阶梯的第一级，后面还要测模型生成可解码文本的能力。对做多语言教育产品的人来说，这张卷子先把短板摊在了桌面上。</p>
+<hr />
+<p>论文：The Linguistic Knowledge Benchmark: Do Language Models Know the Foundations of Early-Grade Literacy?</p>
+<p>作者：Maxime Lelièvre、Alasdair Mackintosh、Dominic Andrews 等</p>
+<p>发表：2026年11月26日，arXiv 预印本（未经同行评审）</p>
+<p>原文：https://arxiv.org/abs/2611.34823</p>
+<p class="meta">每日大模型论文科普速递 · 2026-11-26</p>
+</main>
+</body>
+</html>
