@@ -5,7 +5,33 @@
     <link>https://123hurray.github.io/digest/llm/</link>
     <description>每天从大模型领域新论文 / 预印本中挑选 1 篇，写成中文科普博文。事实以原论文核实，区分正式出版与预印状态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 01 Dec 2026 09:06:08 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 08:55:29 +0800</lastBuildDate>
+    <item>
+      <title>1770 亿参数的大模型，塞进了一部只有 12GB 内存的手机</title>
+      <link>https://123hurray.github.io/digest/llm/2026-12-02-llm.html</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2611.41874</guid>
+      <pubDate>Wed, 02 Dec 2026 08:55:10 +0800</pubDate>
+      <description><![CDATA[<h1>1770 亿参数的大模型，塞进了一部只有 12GB 内存的手机</h1>
+<p>一部只有 12GB 内存的手机，装得下 1770 亿参数的大模型吗？按常规算法，答案是装不下。单作者 Ben Krause 在 11 月 30 日挂上 arXiv 的预印本 Millie 2 给出了一个不同的答案：不用把整个模型塞进内存，让它像流水一样，需要哪一部分就临时调哪一部分。</p>
+<p>Millie 2 的上下文长度达到 100 万 token。模型本身有 1770 亿参数，在百万 token 的长度下，压缩后的权重和注意力数据加起来有 69.5GB，是手机内存的五倍多。Millie 2 的办法是预测：系统提前算出下一层会用到哪些专家，只把这些权重流式载入内存，用完就换掉，注意力数据也按同样的思路处理。手机里任何时候都只留着当前真正需要的那一小部分。</p>
+<p>实测数据是在 iPhone 18 Pro 上跑出来的。短上下文时，生成速度是每秒 14.1 个 token；让它回答一份百万 token 文档里的问题，速度还有每秒 9.9 个 token。经过针对性训练后，Millie 2 在推理、编程、指令遵循和智能体基准上的得分接近它的父模型，具体分数摘要里没有给出。</p>
+<p>这篇论文讲的是一种让大模型离开数据中心、住进手机的工程思路：模型可以很大，内存可以很小，中间靠流式调度来衔接。它还没有经过同行评审。</p>
+<hr />
+<p>论文：Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context</p>
+<p>作者：Ben Krause</p>
+<p>发表：2026年11月30日，arXiv 预印本（未经同行评审）</p>
+<p>原文：https://arxiv.org/abs/2611.41874</p>]]></description>
+      <content:encoded><![CDATA[<h1>1770 亿参数的大模型，塞进了一部只有 12GB 内存的手机</h1>
+<p>一部只有 12GB 内存的手机，装得下 1770 亿参数的大模型吗？按常规算法，答案是装不下。单作者 Ben Krause 在 11 月 30 日挂上 arXiv 的预印本 Millie 2 给出了一个不同的答案：不用把整个模型塞进内存，让它像流水一样，需要哪一部分就临时调哪一部分。</p>
+<p>Millie 2 的上下文长度达到 100 万 token。模型本身有 1770 亿参数，在百万 token 的长度下，压缩后的权重和注意力数据加起来有 69.5GB，是手机内存的五倍多。Millie 2 的办法是预测：系统提前算出下一层会用到哪些专家，只把这些权重流式载入内存，用完就换掉，注意力数据也按同样的思路处理。手机里任何时候都只留着当前真正需要的那一小部分。</p>
+<p>实测数据是在 iPhone 18 Pro 上跑出来的。短上下文时，生成速度是每秒 14.1 个 token；让它回答一份百万 token 文档里的问题，速度还有每秒 9.9 个 token。经过针对性训练后，Millie 2 在推理、编程、指令遵循和智能体基准上的得分接近它的父模型，具体分数摘要里没有给出。</p>
+<p>这篇论文讲的是一种让大模型离开数据中心、住进手机的工程思路：模型可以很大，内存可以很小，中间靠流式调度来衔接。它还没有经过同行评审。</p>
+<hr />
+<p>论文：Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context</p>
+<p>作者：Ben Krause</p>
+<p>发表：2026年11月30日，arXiv 预印本（未经同行评审）</p>
+<p>原文：https://arxiv.org/abs/2611.41874</p>]]></content:encoded>
+    </item>
     <item>
       <title>一道题就够了：推理模型学会在缺条件时说不知道</title>
       <link>https://123hurray.github.io/digest/llm/2026-12-01-llm.html</link>
