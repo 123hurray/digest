@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>只改千分之三的权重，模型不再想个没完</title>
+<style>
+body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; line-height: 1.9; color: #222; margin: 0; padding: 0; background: #fafafa; }
+main { max-width: 720px; margin: 0 auto; padding: 24px 20px 60px; background: #fff; }
+h1 { font-size: 1.5rem; line-height: 1.5; }
+h2 { font-size: 1.2rem; margin-top: 2em; border-left: 4px solid #1a73e8; padding-left: 10px; }
+img { max-width: 100%; }
+ul, ol { padding-left: 1.2em; margin: 0.8em 0; }
+li { margin-bottom: 0.5em; }
+.meta { color: #888; font-size: 0.85rem; }
+a { color: #1a73e8; }
+</style>
+</head>
+<body>
+<main>
+<h1>只改千分之三的权重，模型不再想个没完</h1>
+<p>会推理的大模型有个毛病，越是简单的题越容易想个没完。答出答案之后还要回头反复检查，怀疑自己是不是算错了，检查来检查去反而可能把对的答案改错。想得太长拖慢速度，反复自我怀疑还会导致循环截断和自我推翻，这就是所谓的过度思考。</p>
+<p>常规的治法都不彻底。解码时截断思考长度治标不治本，提前退出的探测器也改不了模型内在的推理节奏。用强化学习加长度惩罚倒是能让模型少想一点，可那需要昂贵的验证器，训练也不稳定。</p>
+<p>Qihong Lin 团队在 arXiv 上发表的 StratEdit 换了一条路。它不用强化学习，也不用标准答案，只对模型权重做一次静态编辑，推理时没有任何额外开销，改动的权重不到 0.3%。编辑的方向是从数学提示的采样中提取出来的，瞄准的是与思考长度耦合的 Fisher 方向。做法是找到控制模型想多想少的那一小撮权重，把它们往少想的方向推一把。</p>
+<p>效果相当干净。在稠密模型 Qwen3-8B 和稀疏混合专家模型 Qwen3.5-35B-A3B 两个盲测基准上，思考长度平均缩短了 57%。简单题上，模型答出答案后又回头反复检查的次数从 14 到 20 次降到了约 4 次。模型还自发学会了难易有别，最难题和最简单题的思考长度之比从约 3 倍拉开到了 4.2 到 4.3 倍，难题照样想得久，简单题不再磨蹭。</p>
+<p>编辑方向虽然只从数学提示里提取，效果却迁移到了逻辑和非数学任务上。准确率方面，8B 稠密模型保持不变，35B 稀疏模型在所有留出基准上都有提升，盲测 MATH 提升了 10.1 个百分点。副作用也很小，通用困惑度只变化了 0.05%，几乎可以忽略。</p>
+<p>这是一篇 arXiv 预印本，未经同行评审。</p>
+<hr />
+<p>论文：StratEdit: Curing Overthinking via 0.3% Weight Edits Without RL</p>
+<p>作者：Qihong Lin, Xinyu Xie, Huabing Yan</p>
+<p>发表：2026年12月3日公告，arXiv 预印本（未经同行评审）</p>
+<p>原文：https://arxiv.org/abs/2612.04220</p>
+<p class="meta">每日大模型论文科普速递 · 2026-12-03</p>
+</main>
+</body>
+</html>
