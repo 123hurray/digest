@@ -5,7 +5,39 @@
     <link>https://123hurray.github.io/digest/llm/</link>
     <description>每天从大模型领域新论文 / 预印本中挑选 1 篇，写成中文科普博文。事实以原论文核实，区分正式出版与预印状态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 04 Dec 2026 08:56:01 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:51:27 +0800</lastBuildDate>
+    <item>
+      <title>语音模型听得懂语气，说话却用不上</title>
+      <link>https://123hurray.github.io/digest/llm/2026-12-05-llm.html</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.05670</guid>
+      <pubDate>Sat, 05 Dec 2026 08:51:20 +0800</pubDate>
+      <description><![CDATA[<h1>语音模型听得懂语气，说话却用不上</h1>
+<p>同一句话，爱玩的孩子说出来和疲惫的成年人说出来，意思可能完全不同。是真诚还是讽刺，同样改变整句话的含义。语音大模型要想像人一样对话，不只要听懂字面意思，还得根据说话人的情绪、语气和态度决定说什么，再用合适的语气说出来。台湾大学的 Hsiao-Ying Huang 团队把这件事拆成三环逐一诊断，感知、决策、表达，结果发现模型卡住的地方不在耳朵，而在嘴。</p>
+<p>感知这一环没有问题。在 SpeechParaling-Bench 的情景适应子集上，模型直接识别说话人言外属性的准确率在 59.0% 到 81.2% 之间，四个维度都高于随机水平。用线性探针去读模型第 24 层隐藏状态，情绪、年龄、态度、讽刺、性别五个维度的区分度在 0.798 到 0.991 之间，平均准确率 78.5%，其中性别 95.4%，年龄 84.6%。模型心里有数。</p>
+<p>决策是第一道坎。按 0 到 3 分打分，基线模型拟定的回答内容能得 1.75 分，语气表达只有 1.26 分。给模型加一句行为提醒，告诉它注意说话人的状态，内容升到 2.42 分，语气只升到 1.54 分。遍历多种提示条件，语气最高 2.09 分，内容最高可达 2.85 分。模型会想内容，不会定语气。</p>
+<p>表达是第二道坎。与语气相关的区分度越靠近最终语音生成层下降越急，提示也无法可靠地增强它。语气信息在最后几层漏掉了，模型心里有数，嘴上说不出来。</p>
+<p>团队的办法是让模型自己教自己。先用行为提醒提示让模型生成更好的回答，再把这些回答当作偏好训练的监督信号，这就是他们提出的 Warning-Elicited DPO。整个过程不需要人工逐对标注偏好，也不需要额外的奖励模型，推理时一次生成，不用额外提示。</p>
+<p>效果很明显。在 SpeechParaling-Bench 上，对固定参照回答的胜率从 37.0% 提升到 58.1%，在 EchoMind 上从 33.2% 提升到 53.6%，超过了监督微调、在线策略蒸馏和它所来源的两步提示法。分项看，内容相关性提升 0.52 和 0.41，言外对齐提升 0.47 和 0.48。通用能力也没有被牺牲，VoiceBench 总分从 65.76 微升到 66.14。</p>
+<p>局限也写得很清楚。全部后训练实验只在 Step-Audio2-mini 一个模型上做，训练语音由指令引导的语音合成系统生成，和真实自发语音可能有差异。跨架构、跨语言的验证留待后续工作。</p>
+<hr />
+<p>论文：Heard but Not Spoken: Locating and Mitigating the Paralinguistic Bottleneck in Spoken Language Models with Warning-Elicited Preference Training</p>
+<p>作者：Hsiao-Ying Huang, Abdelrahman Mohamed, Hung-yi Lee</p>
+<p>发表：2026年12月3日，arXiv 预印本，未经同行评审</p>
+<p>原文：https://arxiv.org/abs/2612.05670</p>]]></description>
+      <content:encoded><![CDATA[<h1>语音模型听得懂语气，说话却用不上</h1>
+<p>同一句话，爱玩的孩子说出来和疲惫的成年人说出来，意思可能完全不同。是真诚还是讽刺，同样改变整句话的含义。语音大模型要想像人一样对话，不只要听懂字面意思，还得根据说话人的情绪、语气和态度决定说什么，再用合适的语气说出来。台湾大学的 Hsiao-Ying Huang 团队把这件事拆成三环逐一诊断，感知、决策、表达，结果发现模型卡住的地方不在耳朵，而在嘴。</p>
+<p>感知这一环没有问题。在 SpeechParaling-Bench 的情景适应子集上，模型直接识别说话人言外属性的准确率在 59.0% 到 81.2% 之间，四个维度都高于随机水平。用线性探针去读模型第 24 层隐藏状态，情绪、年龄、态度、讽刺、性别五个维度的区分度在 0.798 到 0.991 之间，平均准确率 78.5%，其中性别 95.4%，年龄 84.6%。模型心里有数。</p>
+<p>决策是第一道坎。按 0 到 3 分打分，基线模型拟定的回答内容能得 1.75 分，语气表达只有 1.26 分。给模型加一句行为提醒，告诉它注意说话人的状态，内容升到 2.42 分，语气只升到 1.54 分。遍历多种提示条件，语气最高 2.09 分，内容最高可达 2.85 分。模型会想内容，不会定语气。</p>
+<p>表达是第二道坎。与语气相关的区分度越靠近最终语音生成层下降越急，提示也无法可靠地增强它。语气信息在最后几层漏掉了，模型心里有数，嘴上说不出来。</p>
+<p>团队的办法是让模型自己教自己。先用行为提醒提示让模型生成更好的回答，再把这些回答当作偏好训练的监督信号，这就是他们提出的 Warning-Elicited DPO。整个过程不需要人工逐对标注偏好，也不需要额外的奖励模型，推理时一次生成，不用额外提示。</p>
+<p>效果很明显。在 SpeechParaling-Bench 上，对固定参照回答的胜率从 37.0% 提升到 58.1%，在 EchoMind 上从 33.2% 提升到 53.6%，超过了监督微调、在线策略蒸馏和它所来源的两步提示法。分项看，内容相关性提升 0.52 和 0.41，言外对齐提升 0.47 和 0.48。通用能力也没有被牺牲，VoiceBench 总分从 65.76 微升到 66.14。</p>
+<p>局限也写得很清楚。全部后训练实验只在 Step-Audio2-mini 一个模型上做，训练语音由指令引导的语音合成系统生成，和真实自发语音可能有差异。跨架构、跨语言的验证留待后续工作。</p>
+<hr />
+<p>论文：Heard but Not Spoken: Locating and Mitigating the Paralinguistic Bottleneck in Spoken Language Models with Warning-Elicited Preference Training</p>
+<p>作者：Hsiao-Ying Huang, Abdelrahman Mohamed, Hung-yi Lee</p>
+<p>发表：2026年12月3日，arXiv 预印本，未经同行评审</p>
+<p>原文：https://arxiv.org/abs/2612.05670</p>]]></content:encoded>
+    </item>
     <item>
       <title>只改千分之三的权重，模型不再想个没完</title>
       <link>https://123hurray.github.io/digest/llm/2026-12-04-llm.html</link>
