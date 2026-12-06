@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>让模型遗忘，只是把知识藏了起来</title>
+<style>
+body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; line-height: 1.9; color: #222; margin: 0; padding: 0; background: #fafafa; }
+main { max-width: 720px; margin: 0 auto; padding: 24px 20px 60px; background: #fff; }
+h1 { font-size: 1.5rem; line-height: 1.5; }
+h2 { font-size: 1.2rem; margin-top: 2em; border-left: 4px solid #1a73e8; padding-left: 10px; }
+img { max-width: 100%; }
+ul, ol { padding-left: 1.2em; margin: 0.8em 0; }
+li { margin-bottom: 0.5em; }
+.meta { color: #888; font-size: 0.85rem; }
+a { color: #1a73e8; }
+</style>
+</head>
+<body>
+<main>
+<h1>让模型遗忘，只是把知识藏了起来</h1>
+<p>大模型也会被要求遗忘。用户要求删掉某段隐私信息，版权方要求下架某部作品，监管要求清除某些有害内容。研究者为此开发了各种遗忘方法，目标是让模型彻底删掉指定的知识，同时保住其他能力。12 月 4 日上线 arXiv 的一篇预印本提出了一个尖锐的问题，这些方法真的把知识删掉了，还是只是把它藏了起来？作者设计了一个叫遗忘指数的指标来回答它。</p>
+<p>遗忘指数的算法很直白。先让模型遗忘一个事实，再数它重新学会这个事实需要多少训练步数，然后除以同一模型学会一个全新编造事实所需的步数。比值越小，说明遗忘越不彻底，因为模型重学被遗忘的东西比学新东西省力得多。如果知识真的被删干净了，重学它应该和学一个全新事实一样费劲，比值接近 1。</p>
+<p>实验覆盖了 3 个模型家族的 4B 到 8B 参数模型，包括 Llama、Gemma 和 Qwen，6 种遗忘方法，3 个事实问答基准，每个配置跑 3 个随机种子。结果是，在 TOFU 这个合成注入知识的基准上，那些通过了干净遗忘检查的模型检查点，遗忘指数只有 0.16 到 0.31，中位 0.25。也就是说，重新学会一个被遗忘的事实，只需要学会一个全新编造事实六分之一到三分之一的训练步数。更值得注意的是，这 8 个合格的检查点全都出在 Llama 模型上，只有 Llama 上有方法能同时做到干净遗忘又保住保留知识。</p>
+<p>藏起来的知识不只学得快，还会被问回来。实验发现，只训练一半被遗忘的事实，另一半没被训练的事实也会被部分带回来。同一问题重复提问，某个检查点对遗忘事实的召回率从 0.08 升到 0.78，问两遍就把藏着的答案问出来了。在 24 个在所有随机种子下都干净遗忘的配置里，15 个在所有种子下都比学新编造事实更快学回被遗忘的内容，剩下的配置里没有一个能证明知识真的被删除了。那些重学代价看起来很高的配置，都伴随着数据打乱不稳定、优化器发散之类的干扰因素，没法当作删除成功的证据。在 RWKU 这个真实知识基准上，4 个单次实验里看起来像真正删除的结果，全部伴随着模型生成能力的损坏。</p>
+<p>这篇预印本的结论很直接。凡是能下定论的地方，被遗忘的知识都是被藏起来而非被删除。遗忘方法的评判标准一直是模型答不出目标问题，同时其他能力不受损。这项研究指出，这套标准测的是模型会不会说，而不是模型还记不记得。对隐私删除和版权下架这类真实诉求来说，这个区别很关键。答不出来不等于删掉了，换个问法或者稍微训练一下，藏着的东西可能又会冒出来。</p>
+<hr />
+<p>论文：The Erasure Index: Your Model Still Remembers What It Unlearned</p>
+<p>作者：Anna Borisiuk, Andrey Savchenko, Alexander Panchenko, Elena Tutubalina</p>
+<p>发表：2026年12月4日上线 arXiv，预印本，未经同行评审</p>
+<p>原文：https://arxiv.org/abs/2612.05870</p>
+<p class="meta">每日大模型论文科普速递 · 2026-12-04</p>
+</main>
+</body>
+</html>
