@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>模型心里有答案，嘴上却答错了</title>
+<style>
+body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; line-height: 1.9; color: #222; margin: 0; padding: 0; background: #fafafa; }
+main { max-width: 720px; margin: 0 auto; padding: 24px 20px 60px; background: #fff; }
+h1 { font-size: 1.5rem; line-height: 1.5; }
+h2 { font-size: 1.2rem; margin-top: 2em; border-left: 4px solid #1a73e8; padding-left: 10px; }
+img { max-width: 100%; }
+ul, ol { padding-left: 1.2em; margin: 0.8em 0; }
+li { margin-bottom: 0.5em; }
+.meta { color: #888; font-size: 0.85rem; }
+a { color: #1a73e8; }
+</style>
+</head>
+<body>
+<main>
+<h1>模型心里有答案，嘴上却答错了</h1>
+<p>考试里有一种让人着急的学生，答案明明就在脑子里，落到卷面上却写错了。一项新研究发现，大语言模型也会这样。研究者让两个模型做因果判断题，其中一个模型 Llama-3.1-8B-Instruct 对每一道题都回答“不是”，正确率和抛硬币没有区别。但当研究者换一种办法，直接去读模型内部的状态，正确答案其实一直都在那里。</p>
+<p>题目来自 Corr2Cause 这项因果推理测试。每道题给模型一段前提，再给一个关于因果关系的假设，让模型判断假设是否成立，答案只有是或不是。Llama 在全部测试题上都选了“不是”，平衡准确率 50.0%，相当于随机猜测。另一个模型 Qwen2.5-7B-Instruct 稍好一些，53%，95% 置信区间是 50.6% 到 55.4%，同样贴着随机水平。只看答卷，两个模型都像完全不会做这类题。</p>
+<p>研究者 Mina Mikhael 没有停在答卷上。他用了一种叫线性探针的办法去读模型的内部状态。探针可以理解成一个很简单的解码器，它不看模型说了什么，只看模型在处理题目时内部那串数字里藏着什么信息。研究者在 4000 道均衡的训练题上教会探针从内部状态里读出答案，再拿到测试题上检验。探针在前提结束时取一份内部状态，在假设结束时取一份，在提示词的最后一个词处再取一份。</p>
+<p>结果很干净。在假设结束的位置读出的内部状态里，探针判断 Llama 的正确率达到 91.2%，Qwen 达到 88.3%。同一个模型，同一批题目，嘴上答错，内部却藏着九成以上的正确率。答案一直都在，只是没能变成输出。</p>
+<p>这种内外反差在认知科学里有个现成的说法，叫行为与表征分离。研究者借的就是这个思路。人脑里也有类似的情形，某些病人语言严重受损，别的认知能力却保留了下来，说明语言和思考未必绑在一起。这项研究把同样的疑问抛给了模型评测。我们平时判断一个模型会不会做题，基本只看它答了什么。这项结果提醒我们，答错未必等于不会，内部状态里可能还藏着没被说出来的信息。</p>
+<p>这也给模型改进指了一个方向。如果答案已经在内部，让模型把它说出来可能比从头教会它更省力。探针本身不是万能钥匙，它只证明信息能被一个简单的解码器读出来，并不能证明模型像人一样理解了因果。而且这项研究只用了两个模型和一项测试，结论能走多远，还要更多实验来验证。</p>
+<p>普通用户读这项研究，趣味正在于它换了一个看模型的方式。我们习惯把聊天机器人当成一个会说话的人，答错了就觉得它不懂。这项研究说，模型内部和它的回答之间可能隔着一层，评测只看回答，看到的只是那一层外面的东西。想真正知道模型会什么，也许得往里面多看一眼。</p>
+<hr />
+<p>论文：Are Correct Causal Answers Decodable Even When Model Behavior Is Weak?</p>
+<p>作者：Mina Mikhael</p>
+<p>发表：2026年12月8日提交，2026年12月9日公告，arXiv（预印本，未经同行评审）</p>
+<p>原文：https://arxiv.org/abs/2612.13667</p>
+<p class="meta">每日大模型论文科普速递 · 2026-12-08</p>
+</main>
+</body>
+</html>
