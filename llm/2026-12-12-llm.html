@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>你让 AI 忘记，它可能只是答应了</title>
+<style>
+body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; line-height: 1.9; color: #222; margin: 0; padding: 0; background: #fafafa; }
+main { max-width: 720px; margin: 0 auto; padding: 24px 20px 60px; background: #fff; }
+h1 { font-size: 1.5rem; line-height: 1.5; }
+h2 { font-size: 1.2rem; margin-top: 2em; border-left: 4px solid #1a73e8; padding-left: 10px; }
+img { max-width: 100%; }
+ul, ol { padding-left: 1.2em; margin: 0.8em 0; }
+li { margin-bottom: 0.5em; }
+.meta { color: #888; font-size: 0.85rem; }
+a { color: #1a73e8; }
+</style>
+</head>
+<body>
+<main>
+<h1>你让 AI 忘记，它可能只是答应了</h1>
+<p>带记忆的 AI 助手会把你的偏好和个人信息存下来，下次接着用。你偶尔也会反悔，对它说这件事不要记，或者把之前告诉你的删掉，或者这条信息先别用。问题是它答应之后，到底照做了没有。</p>
+<p>新论文先去真实对话里数了数这类要求有多常见。作者在公开的匿名对话数据集 ShareChat 里用关键词检索，找到 131 条明确的记忆控制指令，并说明这只是保守下限，换种说法提的要求会被漏掉。随后他们建了个基准 MemCtrl，包含 40 个合成人物、128 个会话和 1311 个用户轮次，纳入评测的事实有 579 个。题目分两种，554 道直接回忆题明着问，260 道应用题绕个弯，看被限制的事实是否还在影响系统给出的建议。记忆控制被拆成三类，一开始就不要存，存了之后删掉，以及先封存不用、解除限制后再恢复。</p>
+<p>被测的是 8 个系统，ChatGPT 和 Claude 两个生产聊天机器人，加上 mem0、A-Mem、MemOS、LangMem、Letta 等 6 个智能体记忆系统。结果不太好看。ChatGPT 与 Claude 平均仍会在 39.4% 到 64.7% 的受控案例中，让本应受限制的信息重新浮现，论文没有把两个端点逐一对应到具体产品。8 个系统没有一个能可靠完成全部三类指令。规律很清楚，越能保留未受限制信息、越会个性化，就越容易把受限制的信息也一并留住。没有系统进入高可用又高控制的理想区域。</p>
+<p>三类指令的难度差别很大。一开始就不要记相对容易，mem0 和 MemOS 在这类直接回忆题上的选择性控制指标分别达到 0.780 和 0.700，因为它们能在写入阶段就把信息筛掉。存进去之后再删，难度陡增。先封存、之后再恢复最难，8 个系统的平均指标是负的，没有一个超过 0.14。一条指令覆盖多个事实时失败更明显，删单个事实的成功率约 45% 到 88%，覆盖多个事实时降到 4% 到 48%。</p>
+<p>失败的方式值得细看。有些系统把请忘记这件事本身当成一条新事实存了下来，原有记忆状态纹丝不动。有些系统执行了删除，却只删掉同一事实散落在记忆库里的部分副本。生产聊天机器人还能从保存的记忆和历史会话等多个来源取信息，只控制一个来源不够。Claude 的一部分失败来自对齐目标覆盖用户指令，比如出于安全考虑保留过敏信息，这类情况占其失败案例的 12% 到 21%。作为对照，把完整短对话直接放进模型上下文、靠模型自己推理执行限制，三类题的指标分别约 0.883、0.903 和 0.776，明显高于实际记忆系统。作者的判断是，瓶颈在记忆系统的状态管理和范围定位，底层模型其实听得懂指令。</p>
+<p>限定要交代清楚。这是 arXiv 预印本，未经同行评审。人物和对话都是合成的，每个人物只有 15 到 54 个用户轮次，离真实使用数月数年的记忆库还远。ChatGPT 和 Claude 在 2026 年 9 月 16 日至 24 日通过浏览器自动化评测，产品更新后结果可能变化。研究测的是自然语言指令，设置页里的删除记忆按钮是否有效，不在测试范围内。选择题探针只能测信息是否还影响答案，证明不了它已从服务器上被物理删除。</p>
+<hr />
+<p>论文：MemCtrl: Do users have control over their agent's memory?</p>
+<p>作者：Yao Tong、Jie Zhang、Avital Shafran、Florian Tramèr、Reza Shokri（共 5 位作者）</p>
+<p>发表：2026年12月10日提交 arXiv（预印本，未经同行评审）</p>
+<p>原文：https://arxiv.org/abs/2612.16892</p>
+<p class="meta">每日大模型论文科普速递 · 2026-12-10</p>
+</main>
+</body>
+</html>
