@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>让 AI 自己训出下一代，最强的只达标 3.4%</title>
+<style>
+body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; line-height: 1.9; color: #222; margin: 0; padding: 0; background: #fafafa; }
+main { max-width: 720px; margin: 0 auto; padding: 24px 20px 60px; background: #fff; }
+h1 { font-size: 1.5rem; line-height: 1.5; }
+h2 { font-size: 1.2rem; margin-top: 2em; border-left: 4px solid #1a73e8; padding-left: 10px; }
+img { max-width: 100%; }
+ul, ol { padding-left: 1.2em; margin: 0.8em 0; }
+li { margin-bottom: 0.5em; }
+.meta { color: #888; font-size: 0.85rem; }
+a { color: #1a73e8; }
+</style>
+</head>
+<body>
+<main>
+<h1>让 AI 自己训出下一代，最强的只达标 3.4%</h1>
+<p>AI 能不能自己造出自己的下一代，这个问题有个专门的名字，递归自我改进。已有的相关基准大多只给智能体小模型和很少的 GPU，与前沿实验室的真实研发差距很大。作者盘点了 17 个近期基准的 687 个任务，多数只给一块甚至零块 GPU，只有 8 个任务涉及 90 亿参数以上的模型。用这种考试测自我改进，测出的结论很难让人放心。</p>
+<p>Mini-Frontier-Lab 把考场放大了。它有 29 个长时开放式研发任务，覆盖预训练、中期训练、监督微调、强化学习和偏好调优。每个任务给一个 8 张 H100 或 H200 的节点和真实的训练工具链，处理的模型检查点在 90 亿到 360 亿参数之间，部署任务甚至到 7630 亿参数，单任务时限最高 14 小时。技术路线由智能体自己决定，没有预设终点。每个任务配一条人类专家标定的前沿线，参照配方由获得额外资源和专家提示的前沿智能体跑出，达到这条线才算解出。</p>
+<p>最难的设计叫环境链。上一个任务的交付物直接成为下一个任务的输入。full-loop 把 5 个任务串起来，从随机权重出发，依次做预训练、中期训练、监督微调、强化学习和偏好调优，54 个智能体小时、8 张 GPU、无人干预，目标是产出一个能聊天的模型。这套串联模拟的正是前沿模型完整的研发周期。</p>
+<p>结果很不客气。研究测了 8 个前沿模型，各用自家厂商的智能体外壳和最高推理强度。最好的达标率只有 3.4%，即便最强的，平均也只走完从基线到前沿线不到一半的路。3.4% 是达到专家参照配方的试验占比，智能体普遍有实质进展，走完约四成路程，离达标还差一截。行为模式也暴露了问题。智能体大多在第一条思路里反复迭代，看到结果后沿原路再跑一轮的次数约为换新想法的 5 倍，通常还没有什么提升。</p>
+<p>作者的结论克制，当前能力与完整的递归自我改进之间仍有明显差距。这句话的适用范围要看清。这是作者自家的基准和自家的运行结果，测的是竞品智能体，没有 Meta 自家模型，任务规模压缩在单节点 8 张卡，与真实前沿训练仍有量级差距。论文是 arXiv 预印本，未经同行评审，也没有独立复现。它支持的判断只有一条，离完整自我改进还有明显距离。时间表会怎样，这篇论文没有给出答案。</p>
+<hr />
+<p>论文：Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?</p>
+<p>作者：Jiacheng Zhu、Yuxiang Wei、Fred Zhang 等（共 25 位作者，以 Meta FAIR / Meta TBD 为主）</p>
+<p>发表：2026年12月10日提交，2026年12月11日公告，arXiv 预印本（未经同行评审）</p>
+<p>原文：https://arxiv.org/abs/2612.17333</p>
+<p class="meta">每日大模型论文科普速递 · 2026-12-10</p>
+</main>
+</body>
+</html>
