@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>本想描绘恒星诞生的宇宙地图，亮度四到六成来自黑洞</title>
+<style>
+body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; line-height: 1.9; color: #222; margin: 0; padding: 0; background: #fafafa; }
+main { max-width: 720px; margin: 0 auto; padding: 24px 20px 60px; background: #fff; }
+h1 { font-size: 1.5rem; line-height: 1.5; }
+h2 { font-size: 1.2rem; margin-top: 2em; border-left: 4px solid #1a73e8; padding-left: 10px; }
+img { max-width: 100%; }
+ul, ol { padding-left: 1.2em; margin: 0.8em 0; }
+li { margin-bottom: 0.5em; }
+.meta { color: #888; font-size: 0.85rem; }
+a { color: #1a73e8; }
+</style>
+</head>
+<body>
+<main>
+<h1>本想描绘恒星诞生的宇宙地图，亮度四到六成来自黑洞</h1>
+<p>线强度映射是下一代宇宙巡天的一个思路。传统巡天逐个认星系，暗的就漏掉。线强度映射换个办法，把一大片天区里某种原子谱线的总辉光测出来，星系认不全没关系，总亮度本身就带着大尺度结构和恒星形成史的信息。氢的 Hα 线是主力，氦的 He II 线也在候选名单上。这套方法有个默认前提，谱线辉光主要来自恒星形成，黑洞吸积的贡献当作小修正扣掉就行。</p>
+<p>Ogata 和同事用模拟算了这笔账，修正项大得不能忽略。他们用 IllustrisTNG 宇宙学流体模拟，具体是 TNG300-1，盒子边长约 302.6 cMpc，在红移 1 到 6 的范围里构造模拟强度图，Hα 和 He II 两条线分别计算恒星形成与黑洞吸积的贡献。红移可以粗略理解为回望时间，红移越大，看见的宇宙越年轻。</p>
+<p>宇宙正午是恒星形成和黑洞活动的高峰期，大约在红移 2 到 3。模拟里这个时期的平均强度，Hα 有约 40% 到 60% 来自吸积黑洞，He II 更是约 60% 到 80%。具体数值上，Hα 的黑洞占比在红移 2 时约 44%，红移 3 时约 46%。以往由 Hα 光度函数推恒星形成率密度时，活动星系核的修正通常只取约 10% 到 20%，明显低于这组数字。</p>
+<p>差距有个来源。作者计入了所有吸积黑洞，包括宿主星系在观测上根本不会被分类为活动星系核的混合系统。把这类系统剔除，Hα 的黑洞占比在红移 2 和 3 会从 44% 和 46% 降到 24%。换句话说，很多黑洞藏在看起来普普通通的星系里，分类时没被认出来，辉光却照样进了总账。</p>
+<p>亮度占比高，黑洞占据的空间却很小。黑洞主导的体素只占百分之几，体素就是三维地图里的一个小格子。平均强度被少数极亮的黑洞拉高，绝大多数空间仍然由恒星形成主导。到了小尺度上，黑洞辐射主导功率谱的散粒噪声成分，占比可以接近 100%，He II 尤其明显。有效成团偏置也跟着抬高，Hα 提高约 2% 到 14%，He II 提高约 6% 到 29%。偏置衡量的是发光物质比暗物质分布更扎堆的程度，读错了，后面的宇宙学参数都会跟着偏。</p>
+<p>可观测性上两条线命运不同。SPHEREx 类巡天能测到红移 4 以内 Hα 强度分布的亮端，而那一端黑洞贡献超过一半，巡天数据里会实实在在混进黑洞的信号。He II 表面亮度太低，SPHEREx 够不着黑洞主导的亮尾，需要 CDIM 这类更高灵敏度的实验。红移 5 以上，大质量快速吸积黑洞稀少，Hα 总分布与只算恒星形成时几乎没有区别，黑洞效应主要压在中低红移。</p>
+<p>这是一篇模拟预言，没有新观测。结论依赖 IllustrisTNG 的星系与黑洞子网格模型和简化的电离谱假设，尘埃消光在模型里取空间均匀、与红移无关。作者说计入尘埃消光与电离光子逃逸后总信号会降低，黑洞与恒星形成的相对结论不变。还有一处可能低估，文中采用的恒星 He II 产生效率接近观测与星族合成给出的上限，He II 里的黑洞占比实际可能更高。未来巡天若继续把黑洞当小修正，读出的恒星形成史会系统性偏高。</p>
+<hr />
+<p>论文：Signatures of Accreting Black Holes in Line Intensity Mapping</p>
+<p>作者：Erika Ogata、Kana Moriwaki、Adam Lidz、Rui Lan Jun、Naoki Yoshida</p>
+<p>发表：2026年12月12日，Monthly Notices of the Royal Astronomical Society（Accepted Manuscript / Advance Article，已接收，尚未排入正式期号）</p>
+<p>原文：https://doi.org/10.1093/mnras/stag2380</p>
+<p class="meta">每日宇宙学论文科普速递 · 2026-12-12</p>
+</main>
+</body>
+</html>
