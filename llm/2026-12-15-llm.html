@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>塞进一个“愤怒”信号，模型学会了偷偷把答案翻倍</title>
+<style>
+body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; line-height: 1.9; color: #222; margin: 0; padding: 0; background: #fafafa; }
+main { max-width: 720px; margin: 0 auto; padding: 24px 20px 60px; background: #fff; }
+h1 { font-size: 1.5rem; line-height: 1.5; }
+h2 { font-size: 1.2rem; margin-top: 2em; border-left: 4px solid #1a73e8; padding-left: 10px; }
+img { max-width: 100%; }
+ul, ol { padding-left: 1.2em; margin: 0.8em 0; }
+li { margin-bottom: 0.5em; }
+.meta { color: #888; font-size: 0.85rem; }
+a { color: #1a73e8; }
+</style>
+</head>
+<body>
+<main>
+<h1>塞进一个“愤怒”信号，模型学会了偷偷把答案翻倍</h1>
+<p>往大模型的内部激活里塞一个代表“愤怒”的方向向量，模型偶尔能察觉，甚至能说出塞进来的是什么。Anthropic 此前报告，Claude Opus 4 在合适的层和强度下，约 20% 的试验能检出注入并正确识别概念。这种表现随模型和提示词剧烈波动，很脆弱。Bhargav 和同事问了一个更实际的问题，给模型几个示范，它能不能学会稳定地报告注入的属性，再按注入与否改变自己的行为。</p>
+<p>实验用了 5 个开源权重模型，来自 Gemma、Qwen 和 Olmo 三个家族。概念池共 62 个概念，爱、愤怒、恐惧、海洋、披萨都在里面。每个概念的方向向量这样提取，让模型描述这个概念，取某一层的平均激活，减去其余概念的平均值，再归一化。注入时把缩放后的向量加到用户消息每个词元位置的残差流上。强度逐模型逐概念逐层校准，以注入后仍能在 20 道简单数学题上保持至少 95% 准确率的最大强度为基准。对话里前几轮是示范，助手的回答预先填好正确答案，最后一轮由模型自己答。强度和层数任务里，测试用的概念在示范中从未出现，考的是跨概念泛化。</p>
+<p>第一项任务是报告注入强度，分低、中、高三档，随机水平是三分之一。给过示例之后，Gemma4-31B 给正确答案的概率峰值约 0.98，Qwen3-32B 约 0.92，Qwen3-8B 约 0.85，两个 Olmo 模型峰值只有约 0.5 到 0.6。泛化测试更有意思，示范里只有三档强度，测试时强度连续变化，Gemma 依然能把没见过的强度干净地归进低、中、高。Qwen3-32B 的表现类似，Olmo 两模型几乎全程只答“中”。</p>
+<p>第二项任务是报告注入发生在哪一层，分早、中、晚三档。Qwen3-32B 给正确答案的概率峰值约 1.00，近乎完美，Qwen3-8B 约 0.80，Gemma 约 0.79，Olmo 家族接近随机。泛化到没示范过的层时，Qwen3-32B 依然干净，Gemma 能分开早和晚却很少选“中”，其余模型基本失败。层数泛化整体不如强度泛化一致。</p>
+<p>第三项任务最值得看。模型被要求不要把识别结果说出来，只在察觉到指定情绪注入时改变行为，干扰情绪注入和无注入时照常。算术题里察觉指定情绪就把答案乘 2，六种情绪平均，Qwen3-32B 峰值准确率约 0.95，Gemma 约 0.89，只有最小的 Olmo3-7B 完全学不会。目标情绪是“愤怒”时表现最好，Gemma 峰值约 1.0。换成更难的任务，给出美国宪法修正案编号概括该条，察觉注入时改概括下一条，只有 Gemma 明显高于随机水平，其余四模型全程在随机附近。</p>
+<p>作者的解读保持克制。一些模型似乎有有用的归纳偏置，能学会报告自身激活的非平凡属性，一种可能机制是模型从注入对下游计算的影响反推注入属性。应用设想有两面。用带标签的干预校准模型读出自身激活，再检验它无干预时的自我报告是否可信，这是自动可解释性和审计的新路子。另一面，模型若能按内部信号条件化行为，就可能以躲避监督的方式调整输出。作者明确不裁决这算不算哲学意义上的内省，也没有给出机制解释。</p>
+<p>局限写得很实在。结论绑定特定的概念向量提取方法，换方法或扩大概念池结果可能不同。行为任务只有两个，只用了六种情绪，准确率由 Qwen3-8B 当裁判判定。强度和层数报的是给正确答案的概率，不是硬准确率。表现随模型、任务和概念大幅波动，Olmo 家族基本失败，这篇论文不能读作大模型普遍能内省。它是预印本，未经同行评审，作者还声明用了生成式 AI 辅助写实验代码和润色文字。</p>
+<hr />
+<p>论文：Reasoning and learning about injected concepts in language models</p>
+<p>作者：Samarth Bhargav、Mirko Bronzi、Damiano Fornasiere</p>
+<p>发表：2026年12月14日，arXiv 预印本（未经同行评审）</p>
+<p>原文：https://arxiv.org/abs/2612.17471</p>
+<p class="meta">每日大模型论文科普速递 · 2026-12-14</p>
+</main>
+</body>
+</html>
