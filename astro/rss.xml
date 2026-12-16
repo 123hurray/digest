@@ -5,7 +5,35 @@
     <link>https://123hurray.github.io/digest/astro/</link>
     <description>每天从主流天文期刊新论文中挑选 1 篇，写成中文科普博文。事实以原论文核实，区分正式出版与预印状态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 15 Dec 2026 08:48:40 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:50:37 +0800</lastBuildDate>
+    <item>
+      <title>土卫六大气里，确证了一种通向甘氨酸的分子</title>
+      <link>https://123hurray.github.io/digest/astro/2026-12-16-astro.html</link>
+      <guid isPermaLink="true">https://iopscience.iop.org/article/10.3847/2041-8213/aec21c</guid>
+      <pubDate>Wed, 16 Dec 2026 08:50:34 +0800</pubDate>
+      <description><![CDATA[<h1>土卫六大气里，确证了一种通向甘氨酸的分子</h1>
+<p>土卫六的橙色大气主要由氮气和甲烷组成，阳光和带电粒子把这些简单分子拆开，碎片再拼成越来越复杂的有机物。拼到哪一步了，一直缺一块关键拼图。甲亚胺的化学式是 CH₂NH，含有一个碳氮双键，化学家把它看作通向甘氨酸和腺嘌呤的前体。甘氨酸是最简单的氨基酸，腺嘌呤是 DNA 碱基之一。过去卡西尼号的质谱仪在土卫六上层大气测到过一个信号，人们推测那是质子化的甲亚胺，并由此估出甲亚胺的含量约有十 ppm。质谱的分辨能力有限，同质量的其他分子也能给出类似信号，中性的甲亚胺本身始终没有被坐实。</p>
+<p>Thelen 和同事用 ALMA 射电望远镜阵列盯了土卫六两轮。第一轮在 2024 年底到 2025 年初，他们在数据里找到一条可疑的谱线，于是申请了台长机动时间，在 2025 年 12 月和 2026 年 4 月补做第二轮观测。最后三条谱线都对上了实验室目录里的甲亚胺频率，显著性分别是 4.7σ、5.8σ 和 3.3σ。单条线都不算强，三条线来自两轮独立观测，频率又严丝合缝，作者据此称这是一次确证性探测。土卫六上这是首个被探测到的稳定亚胺。</p>
+<p>量有多大呢？在中间层，也就是大气中段，甲亚胺的体积混合比只有 0.1 到 1 ppb，十亿分之一上下。往高处走含量上升，到约 1000 公里高的热层能达到约 10 ppm，正好接上卡西尼当年的推断。600 公里高度处，甲亚胺与氰化氢的比值约为千分之一到千分之五，和冷星际云里的比例相近。换句话说，土卫六的甲亚胺比氰化氢少一百到一千倍，在有机分子里属于稀有品种。</p>
+<p>观测还顺手检验了大气化学模型。只靠阳光驱动高层化学的模型能把数据拟合得不错，名义模型放大 1.16 倍就够了。另一些模型假设银河宇宙线深入低层大气，在那里再造出一层甲亚胺，这类模型拟合得很差。宇宙线造甲亚胺的本事，过去被高估了。所有模型剖面都需要往上调一点，中间层的实际含量可能比预言的还多些。</p>
+<p>需要说清的是，这次找到的是原料，甘氨酸和腺嘌呤在土卫六上依然没有被确证。谱线弱，团队只能整体缩放模型剖面去拟合，没法逐层反演，多种垂直分布都能给出同样好的拟合，所以柱密度只能给一个范围。300 公里以下的低层大气数据不灵敏，那里的含量约束不住。ALMA 的波束和土卫六在天上的大小差不多，拿到的是整盘平均的光谱，画不出空间分布图。2030 年代蜻蜓号任务会直接采样土卫六表面，到那时这类分子的去向才有机会查清。</p>
+<hr />
+<p>论文：Detection of CH₂NH on Titan</p>
+<p>作者：Alexander E. Thelen、Conor A. Nixon、Martin A. Cordiner、Steven B. Charnley、Véronique Vuitton、Benjamin Benne、Jean-Christophe Loison、Kevin M. Hickson、Nicholas A. Teanby、Katherine de Kleer、Bryan Butler、Zbigniew Kisiel、Karen Willacy、Michel Dobrijevic、Patrick G. J. Irwin</p>
+<p>发表：2026年12月14日，The Astrophysical Journal Letters 1013(2), L31（正式出版）</p>
+<p>原文：https://iopscience.iop.org/article/10.3847/2041-8213/aec21c</p>]]></description>
+      <content:encoded><![CDATA[<h1>土卫六大气里，确证了一种通向甘氨酸的分子</h1>
+<p>土卫六的橙色大气主要由氮气和甲烷组成，阳光和带电粒子把这些简单分子拆开，碎片再拼成越来越复杂的有机物。拼到哪一步了，一直缺一块关键拼图。甲亚胺的化学式是 CH₂NH，含有一个碳氮双键，化学家把它看作通向甘氨酸和腺嘌呤的前体。甘氨酸是最简单的氨基酸，腺嘌呤是 DNA 碱基之一。过去卡西尼号的质谱仪在土卫六上层大气测到过一个信号，人们推测那是质子化的甲亚胺，并由此估出甲亚胺的含量约有十 ppm。质谱的分辨能力有限，同质量的其他分子也能给出类似信号，中性的甲亚胺本身始终没有被坐实。</p>
+<p>Thelen 和同事用 ALMA 射电望远镜阵列盯了土卫六两轮。第一轮在 2024 年底到 2025 年初，他们在数据里找到一条可疑的谱线，于是申请了台长机动时间，在 2025 年 12 月和 2026 年 4 月补做第二轮观测。最后三条谱线都对上了实验室目录里的甲亚胺频率，显著性分别是 4.7σ、5.8σ 和 3.3σ。单条线都不算强，三条线来自两轮独立观测，频率又严丝合缝，作者据此称这是一次确证性探测。土卫六上这是首个被探测到的稳定亚胺。</p>
+<p>量有多大呢？在中间层，也就是大气中段，甲亚胺的体积混合比只有 0.1 到 1 ppb，十亿分之一上下。往高处走含量上升，到约 1000 公里高的热层能达到约 10 ppm，正好接上卡西尼当年的推断。600 公里高度处，甲亚胺与氰化氢的比值约为千分之一到千分之五，和冷星际云里的比例相近。换句话说，土卫六的甲亚胺比氰化氢少一百到一千倍，在有机分子里属于稀有品种。</p>
+<p>观测还顺手检验了大气化学模型。只靠阳光驱动高层化学的模型能把数据拟合得不错，名义模型放大 1.16 倍就够了。另一些模型假设银河宇宙线深入低层大气，在那里再造出一层甲亚胺，这类模型拟合得很差。宇宙线造甲亚胺的本事，过去被高估了。所有模型剖面都需要往上调一点，中间层的实际含量可能比预言的还多些。</p>
+<p>需要说清的是，这次找到的是原料，甘氨酸和腺嘌呤在土卫六上依然没有被确证。谱线弱，团队只能整体缩放模型剖面去拟合，没法逐层反演，多种垂直分布都能给出同样好的拟合，所以柱密度只能给一个范围。300 公里以下的低层大气数据不灵敏，那里的含量约束不住。ALMA 的波束和土卫六在天上的大小差不多，拿到的是整盘平均的光谱，画不出空间分布图。2030 年代蜻蜓号任务会直接采样土卫六表面，到那时这类分子的去向才有机会查清。</p>
+<hr />
+<p>论文：Detection of CH₂NH on Titan</p>
+<p>作者：Alexander E. Thelen、Conor A. Nixon、Martin A. Cordiner、Steven B. Charnley、Véronique Vuitton、Benjamin Benne、Jean-Christophe Loison、Kevin M. Hickson、Nicholas A. Teanby、Katherine de Kleer、Bryan Butler、Zbigniew Kisiel、Karen Willacy、Michel Dobrijevic、Patrick G. J. Irwin</p>
+<p>发表：2026年12月14日，The Astrophysical Journal Letters 1013(2), L31（正式出版）</p>
+<p>原文：https://iopscience.iop.org/article/10.3847/2041-8213/aec21c</p>]]></content:encoded>
+    </item>
     <item>
       <title>被银河系吞掉的星系，留下了一批钍铕比一模一样的恒星</title>
       <link>https://123hurray.github.io/digest/astro/2026-12-15-astro.html</link>
