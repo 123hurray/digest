@@ -5,7 +5,37 @@
     <link>https://123hurray.github.io/digest/life/</link>
     <description>每天从主流生命科学 / 脑神经科学期刊新论文中挑选 1 篇，写成中文科普博文。事实以原论文核实，区分正式出版与预印状态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 16 Dec 2026 08:50:37 +0800</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 08:49:21 +0800</lastBuildDate>
+    <item>
+      <title>小鼠大脑的接线图，第一次细到单个神经元的分支</title>
+      <link>https://123hurray.github.io/digest/life/2026-12-17-life.html</link>
+      <guid isPermaLink="true">https://www.nature.com/articles/s41586-026-11381-y</guid>
+      <pubDate>Thu, 17 Dec 2026 08:49:18 +0800</pubDate>
+      <description><![CDATA[<h1>小鼠大脑的接线图，第一次细到单个神经元的分支</h1>
+<p>过去画大脑连接图，画的是脑区和脑区之间有没有通路，像一张城市之间的公路图。神经元个体长什么样、轴突在哪里分叉、末梢伸进哪些区域，这些细节大多缺席。12 月 16 日 Nature 上线的这篇论文是美国 BRAIN 计划细胞普查网络的旗舰整合工作，65 位作者汇总了同批发表的一系列研究，把小鼠全脑连接图谱推进到了单个神经元的分支形态这一层。</p>
+<p>规模先说清楚。联盟在数百个小鼠脑样本中成像了估计 20 万个带分支结构的神经元，集体数字重建了约 2.5 万个单神经元，比此前全脑单神经元重建量高约一个数量级。其中 4107 个是全脑投射神经元，树突和轴突分支完整重建，包含数百万个推定的轴突膨体，那是轴突上可能形成突触的小鼓包。另有 20905 个是局部形态追踪。1 万个重建经过人工校对，来自近 100 个不同脑区，九成以上已配准到 Allen 小鼠脑共同坐标框架里，不同实验室的数据因此能叠在同一张图上看。</p>
+<p>方法上是多路并进。示踪剂注射给出全脑中尺度投射图谱，新增了数千次注射的图像体积。稀疏标记让单个神经元从人群里显形，fMOST 和 MouseLight 双光子成像负责把它们完整拍下来，单突触狂犬病毒追踪标出直接的上游输入，BARseq 原位测序则在 9 个小鼠前脑半球中分析了 1030 万个细胞的分子身份。皮层区之间的细胞类型组成越相似，区与区之间的连接往往越强，分子身份和接线方式在这里对上了。</p>
+<p>图谱一细，旧分区就开始松动。前丘脑核团是 Papez 回路的核心，和情景记忆、注意、空间导航都有关，经典划分只有 3 个亚核，新数据把它细分为 14 个功能不同的结构域，各有独特的输入输出接线。尾壳核按基因表达与连接划分为 5 个亚区，黑质网状部也是 5 个，和早先研究提出的 29、36、15 个形成对比。研究者还提出一个初级内脏运动皮层的概念，它由三部分组成，分别直接调控副交感输出、连接交感输出相关区域、经单突触投射到下丘脑调控神经内分泌活动。前下托的 93 个神经元做无监督聚类得到 5 类投射模式，推翻了投射随机变化的零假设，某一类只投射到内侧膝状体核，下丘脑投射只来自另一类。个体形态有随机变异，接线却受脑区特异的约束，呈刻板化的架构。</p>
+<p>数据全部开放。Brain Image Library 目前托管 14000 多个公开数据集，覆盖 14 个物种，其中约 1200 个是与本文相关的联盟数据集，另有约 80 万个处于不同校对阶段的神经元形态重建。社区可以在这套资源上继续重建数十万个神经元，图谱会越补越密。</p>
+<p>限定条件同样要说清。这是纯小鼠研究，没有人体实验，不能直接外推到人脑，对自闭症、阿尔茨海默病等疾病的意义是提供健康回路的基线。它也是形态与投射图谱，不是突触级连接图，由轴突和树突的空间重叠推断出的是潜在连接，不等于已证实的突触。两只小鼠的脑在单神经元形态层面无法对齐，图谱工作在中尺度，分区的锐利边界带有虚假具体性，部分过渡实际是连续的。作者举了个例子，一次非特异注射只有 43% 落在目标区，30% 在邻区。把这些都算进去，这张图依然是目前最细的小鼠全脑接线底图，往后的回路研究多半要在这张底图上落点。</p>
+<hr />
+<p>论文：The neuronal circuit architecture of mouse brains</p>
+<p>作者：Partha P. Mitra、Carolina Tecuatl、Linus Manubens-Gil、Chris Mezias、Houri Hintiryan、Masood A. Akram、Ken Arima、Thomas L. Athey、Somesh Balani、Samik Banerjee、Xiaoyin Chen、Xin Chen、Ricardo Coronado-Leija、Patrick Edson、David Feng、Tiago A. Ferreira、Patrick J. Flannery、Stacey Greene、Shengdian Jiang、Mariah Kenney、Jaikishan Jayakumar、Yingxin Li、Josephine K. Liwang、Ketan Mehta、Keivan Moradi、Rodrigo Muñoz-Castañeda、Sumit Nanda、Arun Narasimhan、Chang Sin Park、Lei Qu、Konrad Rokicki、Mitchell Rudd、Mara C. P. Rue、Stephen Savoia、David Schauder、Staci A. Sorensen、Kaitlin M. Stouffer、Iaroslavna Vasylieva、Logan A. Walker、Lijun Wang、Quanxin Wang、Yimin Wang、Diek W. Wheeler、Feng Xiong、Ming Yan、Shenqin Yao、Zexin Yuan、Zhixi Yun、Jiangyang Zhang、Lingli Zhang、Lijuan Liu、Yufeng Liu、Michael I. Miller、Pavel Osten、Alan M. Watson、X. William Yang、Hongkui Zeng、Dawen Cai、James C. Gee、Michael Hawrylycz、Yongsoo Kim、Daniel J. Tward、Hong-Wei Dong、Hanchuan Peng、Giorgio A. Ascoli</p>
+<p>发表：2026年12月16日，Nature 第 660 卷 785–799 页（正式出版）</p>
+<p>原文：https://www.nature.com/articles/s41586-026-11381-y</p>]]></description>
+      <content:encoded><![CDATA[<h1>小鼠大脑的接线图，第一次细到单个神经元的分支</h1>
+<p>过去画大脑连接图，画的是脑区和脑区之间有没有通路，像一张城市之间的公路图。神经元个体长什么样、轴突在哪里分叉、末梢伸进哪些区域，这些细节大多缺席。12 月 16 日 Nature 上线的这篇论文是美国 BRAIN 计划细胞普查网络的旗舰整合工作，65 位作者汇总了同批发表的一系列研究，把小鼠全脑连接图谱推进到了单个神经元的分支形态这一层。</p>
+<p>规模先说清楚。联盟在数百个小鼠脑样本中成像了估计 20 万个带分支结构的神经元，集体数字重建了约 2.5 万个单神经元，比此前全脑单神经元重建量高约一个数量级。其中 4107 个是全脑投射神经元，树突和轴突分支完整重建，包含数百万个推定的轴突膨体，那是轴突上可能形成突触的小鼓包。另有 20905 个是局部形态追踪。1 万个重建经过人工校对，来自近 100 个不同脑区，九成以上已配准到 Allen 小鼠脑共同坐标框架里，不同实验室的数据因此能叠在同一张图上看。</p>
+<p>方法上是多路并进。示踪剂注射给出全脑中尺度投射图谱，新增了数千次注射的图像体积。稀疏标记让单个神经元从人群里显形，fMOST 和 MouseLight 双光子成像负责把它们完整拍下来，单突触狂犬病毒追踪标出直接的上游输入，BARseq 原位测序则在 9 个小鼠前脑半球中分析了 1030 万个细胞的分子身份。皮层区之间的细胞类型组成越相似，区与区之间的连接往往越强，分子身份和接线方式在这里对上了。</p>
+<p>图谱一细，旧分区就开始松动。前丘脑核团是 Papez 回路的核心，和情景记忆、注意、空间导航都有关，经典划分只有 3 个亚核，新数据把它细分为 14 个功能不同的结构域，各有独特的输入输出接线。尾壳核按基因表达与连接划分为 5 个亚区，黑质网状部也是 5 个，和早先研究提出的 29、36、15 个形成对比。研究者还提出一个初级内脏运动皮层的概念，它由三部分组成，分别直接调控副交感输出、连接交感输出相关区域、经单突触投射到下丘脑调控神经内分泌活动。前下托的 93 个神经元做无监督聚类得到 5 类投射模式，推翻了投射随机变化的零假设，某一类只投射到内侧膝状体核，下丘脑投射只来自另一类。个体形态有随机变异，接线却受脑区特异的约束，呈刻板化的架构。</p>
+<p>数据全部开放。Brain Image Library 目前托管 14000 多个公开数据集，覆盖 14 个物种，其中约 1200 个是与本文相关的联盟数据集，另有约 80 万个处于不同校对阶段的神经元形态重建。社区可以在这套资源上继续重建数十万个神经元，图谱会越补越密。</p>
+<p>限定条件同样要说清。这是纯小鼠研究，没有人体实验，不能直接外推到人脑，对自闭症、阿尔茨海默病等疾病的意义是提供健康回路的基线。它也是形态与投射图谱，不是突触级连接图，由轴突和树突的空间重叠推断出的是潜在连接，不等于已证实的突触。两只小鼠的脑在单神经元形态层面无法对齐，图谱工作在中尺度，分区的锐利边界带有虚假具体性，部分过渡实际是连续的。作者举了个例子，一次非特异注射只有 43% 落在目标区，30% 在邻区。把这些都算进去，这张图依然是目前最细的小鼠全脑接线底图，往后的回路研究多半要在这张底图上落点。</p>
+<hr />
+<p>论文：The neuronal circuit architecture of mouse brains</p>
+<p>作者：Partha P. Mitra、Carolina Tecuatl、Linus Manubens-Gil、Chris Mezias、Houri Hintiryan、Masood A. Akram、Ken Arima、Thomas L. Athey、Somesh Balani、Samik Banerjee、Xiaoyin Chen、Xin Chen、Ricardo Coronado-Leija、Patrick Edson、David Feng、Tiago A. Ferreira、Patrick J. Flannery、Stacey Greene、Shengdian Jiang、Mariah Kenney、Jaikishan Jayakumar、Yingxin Li、Josephine K. Liwang、Ketan Mehta、Keivan Moradi、Rodrigo Muñoz-Castañeda、Sumit Nanda、Arun Narasimhan、Chang Sin Park、Lei Qu、Konrad Rokicki、Mitchell Rudd、Mara C. P. Rue、Stephen Savoia、David Schauder、Staci A. Sorensen、Kaitlin M. Stouffer、Iaroslavna Vasylieva、Logan A. Walker、Lijun Wang、Quanxin Wang、Yimin Wang、Diek W. Wheeler、Feng Xiong、Ming Yan、Shenqin Yao、Zexin Yuan、Zhixi Yun、Jiangyang Zhang、Lingli Zhang、Lijuan Liu、Yufeng Liu、Michael I. Miller、Pavel Osten、Alan M. Watson、X. William Yang、Hongkui Zeng、Dawen Cai、James C. Gee、Michael Hawrylycz、Yongsoo Kim、Daniel J. Tward、Hong-Wei Dong、Hanchuan Peng、Giorgio A. Ascoli</p>
+<p>发表：2026年12月16日，Nature 第 660 卷 785–799 页（正式出版）</p>
+<p>原文：https://www.nature.com/articles/s41586-026-11381-y</p>]]></content:encoded>
+    </item>
     <item>
       <title>在扫描仪里开出租车，认路动用了整片皮层网络</title>
       <link>https://123hurray.github.io/digest/life/2026-12-16-life.html</link>
