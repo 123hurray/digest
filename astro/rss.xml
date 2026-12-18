@@ -5,7 +5,35 @@
     <link>https://123hurray.github.io/digest/astro/</link>
     <description>每天从主流天文期刊新论文中挑选 1 篇，写成中文科普博文。事实以原论文核实，区分正式出版与预印状态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 17 Dec 2026 08:49:21 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:51:58 +0800</lastBuildDate>
+    <item>
+      <title>这颗热木星的清晨比傍晚冷了 650 度，清晨那侧还罩着云</title>
+      <link>https://123hurray.github.io/digest/astro/2026-12-18-astro.html</link>
+      <guid isPermaLink="true">https://doi.org/10.3847/2041-8213/aec87f</guid>
+      <pubDate>Fri, 18 Dec 2026 08:51:55 +0800</pubDate>
+      <description><![CDATA[<h1>这颗热木星的清晨比傍晚冷了 650 度，清晨那侧还罩着云</h1>
+<p>Kepler-12 b 是一颗被母星烤得发胀的热木星。它的半径是木星的 1.7 倍，质量只有木星的 0.43 倍，平衡温度约 1500 K。这样的行星被母星潮汐锁定的可能性很高，一面长期朝向恒星，另一面长期背对恒星。昼夜交界处有两条边缘。夜侧的空气转入昼侧的那条叫清晨边缘，昼侧的空气转入夜侧的那条叫傍晚边缘。名字借的是地球上的日出和日落，行星本身没有人站在那里看天亮。</p>
+<p>韦布望远镜在 2024 年 4 月 22 日和 7 月 2 日各看了一次它从母星前方经过的凌星，每次约 11 小时，两次相隔 71 天，用的是 NIRSpec 光谱仪，波长覆盖 0.6 到 5.4 微米。凌星时恒星光会穿过行星大气边缘，气体在不同波长上留下的吸收深浅不同。团队把清晨和傍晚两条边缘分开反演，得到各自的温度和成分。这是这颗行星第一次被这样分边缘测大气，也是韦布清晨傍晚计划里七颗热木星中的一颗。</p>
+<p>结果里最醒目的一组数来自气压 1 毫巴那一层大气。傍晚边缘约 1546 K，清晨边缘约 900 K，两边相差约 650 K。把不确定度算进去，差值的 95% 下限仍高于 408 K。环流模型对平衡温度约 1500 K 的行星通常只预言 200 到 400 K 的边缘温差，此前其他系外行星测到的温差也都不超过约 450 K。最接近的一个例子是 WASP-94 b，温差约 448 K。Kepler-12 b 把这个纪录往外推了一大截。傍晚边缘的空气刚从炽热的昼侧转过来，清晨边缘的空气刚在夜侧待了半圈，温差大说明热量在绕行星搬运的过程中散失得很厉害，或者昼夜之间的环流和模型里设想的不太一样。</p>
+<p>云的分布跟着温度走。清晨边缘在两次观测里都明显更浑浊，气溶胶颗粒很小，平均粒径的保守上限约 0.1 微米，在大气里铺得很高。傍晚边缘的可见大气和无云情形相容，没有需要气溶胶才能解释的信号。云的成分没有定下来，几种候选物质拟合得差不多，只有硫化锰被数据明显压低。气体方面，水蒸气和二氧化碳都有探测，硫化氢只有证据级别的信号，还够不上确认。推算出的元素丰度低于太阳。两条边缘的气体丰度没有测出统计显著的差别，清晨边缘二氧化碳偏高只得到微弱支持，作者没有把它写成结论。</p>
+<p>还有一个没有定论的细节。第二次观测的凌星深度比第一次深了约 50 ppm，两个时期的光谱有显著差别。云层性质发生变化可以解释这个差别，恒星表面本身的斑点活动变化同样可以解释，现有数据排除不掉后者。论文题目里给这部分留的措辞是可能的时间变化证据，写成行星天气变了就超出了数据。眼下能站稳的说法是这颗行星的两条边缘温差异常大，冷的那侧多云，热的那侧晴朗，模型需要解释为什么热量搬运得这么不均匀。</p>
+<hr />
+<p>论文：JWST-MEP: Limb Asymmetries and Possible Evidence for Time Variability in Kepler-12 b</p>
+<p>作者：Måns Holmberg、Néstor Espinoza、Yanbo Pan、Ryan J. MacDonald、Maria E. Steinrueck、Thomas Kennedy、Dominic Samra、Luis Welbanks、Rafael Brahm、Eva-Maria Ahrer、Duncan A. Christie、Wolf Cukier、Carlos Gascón、Kevin Heng、Nathan J. Mayne、Matthew C. Nixon、Diana Powell、Emily Rauscher、Yoav Rotman、Arjun B. Savel</p>
+<p>发表：2026 年 12 月 17 日，The Astrophysical Journal Letters 第 1013 卷第 2 期 L45（正式出版）</p>
+<p>原文：https://doi.org/10.3847/2041-8213/aec87f</p>]]></description>
+      <content:encoded><![CDATA[<h1>这颗热木星的清晨比傍晚冷了 650 度，清晨那侧还罩着云</h1>
+<p>Kepler-12 b 是一颗被母星烤得发胀的热木星。它的半径是木星的 1.7 倍，质量只有木星的 0.43 倍，平衡温度约 1500 K。这样的行星被母星潮汐锁定的可能性很高，一面长期朝向恒星，另一面长期背对恒星。昼夜交界处有两条边缘。夜侧的空气转入昼侧的那条叫清晨边缘，昼侧的空气转入夜侧的那条叫傍晚边缘。名字借的是地球上的日出和日落，行星本身没有人站在那里看天亮。</p>
+<p>韦布望远镜在 2024 年 4 月 22 日和 7 月 2 日各看了一次它从母星前方经过的凌星，每次约 11 小时，两次相隔 71 天，用的是 NIRSpec 光谱仪，波长覆盖 0.6 到 5.4 微米。凌星时恒星光会穿过行星大气边缘，气体在不同波长上留下的吸收深浅不同。团队把清晨和傍晚两条边缘分开反演，得到各自的温度和成分。这是这颗行星第一次被这样分边缘测大气，也是韦布清晨傍晚计划里七颗热木星中的一颗。</p>
+<p>结果里最醒目的一组数来自气压 1 毫巴那一层大气。傍晚边缘约 1546 K，清晨边缘约 900 K，两边相差约 650 K。把不确定度算进去，差值的 95% 下限仍高于 408 K。环流模型对平衡温度约 1500 K 的行星通常只预言 200 到 400 K 的边缘温差，此前其他系外行星测到的温差也都不超过约 450 K。最接近的一个例子是 WASP-94 b，温差约 448 K。Kepler-12 b 把这个纪录往外推了一大截。傍晚边缘的空气刚从炽热的昼侧转过来，清晨边缘的空气刚在夜侧待了半圈，温差大说明热量在绕行星搬运的过程中散失得很厉害，或者昼夜之间的环流和模型里设想的不太一样。</p>
+<p>云的分布跟着温度走。清晨边缘在两次观测里都明显更浑浊，气溶胶颗粒很小，平均粒径的保守上限约 0.1 微米，在大气里铺得很高。傍晚边缘的可见大气和无云情形相容，没有需要气溶胶才能解释的信号。云的成分没有定下来，几种候选物质拟合得差不多，只有硫化锰被数据明显压低。气体方面，水蒸气和二氧化碳都有探测，硫化氢只有证据级别的信号，还够不上确认。推算出的元素丰度低于太阳。两条边缘的气体丰度没有测出统计显著的差别，清晨边缘二氧化碳偏高只得到微弱支持，作者没有把它写成结论。</p>
+<p>还有一个没有定论的细节。第二次观测的凌星深度比第一次深了约 50 ppm，两个时期的光谱有显著差别。云层性质发生变化可以解释这个差别，恒星表面本身的斑点活动变化同样可以解释，现有数据排除不掉后者。论文题目里给这部分留的措辞是可能的时间变化证据，写成行星天气变了就超出了数据。眼下能站稳的说法是这颗行星的两条边缘温差异常大，冷的那侧多云，热的那侧晴朗，模型需要解释为什么热量搬运得这么不均匀。</p>
+<hr />
+<p>论文：JWST-MEP: Limb Asymmetries and Possible Evidence for Time Variability in Kepler-12 b</p>
+<p>作者：Måns Holmberg、Néstor Espinoza、Yanbo Pan、Ryan J. MacDonald、Maria E. Steinrueck、Thomas Kennedy、Dominic Samra、Luis Welbanks、Rafael Brahm、Eva-Maria Ahrer、Duncan A. Christie、Wolf Cukier、Carlos Gascón、Kevin Heng、Nathan J. Mayne、Matthew C. Nixon、Diana Powell、Emily Rauscher、Yoav Rotman、Arjun B. Savel</p>
+<p>发表：2026 年 12 月 17 日，The Astrophysical Journal Letters 第 1013 卷第 2 期 L45（正式出版）</p>
+<p>原文：https://doi.org/10.3847/2041-8213/aec87f</p>]]></content:encoded>
+    </item>
     <item>
       <title>11 光年外一颗安静的红矮星，在比 FM 广播还低的频率上亮了一小时</title>
       <link>https://123hurray.github.io/digest/astro/2026-12-17-astro.html</link>
