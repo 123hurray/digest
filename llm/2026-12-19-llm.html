@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>同一个动作，180 个人看法不一，模型能补齐多少分歧</title>
+<style>
+body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; line-height: 1.9; color: #222; margin: 0; padding: 0; background: #fafafa; }
+main { max-width: 720px; margin: 0 auto; padding: 24px 20px 60px; background: #fff; }
+h1 { font-size: 1.5rem; line-height: 1.5; }
+h2 { font-size: 1.2rem; margin-top: 2em; border-left: 4px solid #1a73e8; padding-left: 10px; }
+img { max-width: 100%; }
+ul, ol { padding-left: 1.2em; margin: 0.8em 0; }
+li { margin-bottom: 0.5em; }
+.meta { color: #888; font-size: 0.85rem; }
+a { color: #1a73e8; }
+</style>
+</head>
+<body>
+<main>
+<h1>同一个动作，180 个人看法不一，模型能补齐多少分歧</h1>
+<p>一个演员做出某个动作，观众判断他表达的是什么情绪。把判断压成得票最高的那个标签，看起来干净，却把观众之间的分歧全抹掉了。Liu 等人想测的是另一件事。大模型能不能把分歧本身建模出来，估出每个情绪标签大概会有多少人选。</p>
+<p>他们先攒了一份真人数据。180 名日本成年人对 180 段表演出来的情绪动作给出判断，一共 32399 条标签。呈现方式分五种，有人只读情景文字，有人读动作描述，有人看动作动画，情景信息有的给有的不给。真人这边先量出两个效应。加上情景，认出表演者意图情绪的比例提高 4.73%。看动画比读动作的文字描述，认对的比例高 10.74%。动作本身携带的信息，文字转述会漏掉一部分。</p>
+<p>然后轮到模型。12 个大模型从文本出发，预测每组观众的判断分布，其中 5 个还额外拿到了动画视频。结果分两层。12 个模型全都抓住了不同表演之间的差异，哪个动作更容易被读成某种情绪，方向大体对。可是没有一个模型能达到真人内部的一致性水平。把同一组观众随机劈成两半，两半的判断分布彼此有多接近，模型和真人之间的接近程度始终够不上这个标杆。模型学到了分歧的形状，精度还差一截。</p>
+<p>补救办法倒是现成。把模型输出和仅仅 3 名真人观察者的判断合在一起，对其余观众反应的估计就明显变好。模型适合当放大器，手里有少量真人标注时，它能把这几份判断扩成更可用的分布估计。作者的结论落得很实，模型可以补充有限的人类数据，每个目标人群和每种呈现条件仍需要真人验证。这份数据来自日本成年人和表演动作，换一个人群、换成日常自发动作，分歧的结构未必照搬。</p>
+<p>这项研究提醒了一件容易被忽略的事。情绪标注的分歧里有信息，多数票标签把它丢了。让模型去拟合分布，等于把这份信息重新请回桌面，只是眼下它还坐不稳主位。</p>
+<hr />
+<p>论文：Large language models augment human estimates of emotion judgments of body movement but fail to replicate interpretive diversity</p>
+<p>作者：Huakun Liu、Xin Wei、Miao Cheng、Felix Dollack、Victor Schneider、Chien-Chung Chen、Hideaki Uchiyama、Kiyoshi Kiyokawa、Monica Perusquia-Hernandez</p>
+<p>发表：2026 年 12 月 17 日提交，arXiv:2612.27802（预印本，未经同行评审）</p>
+<p>原文：https://arxiv.org/abs/2612.27802</p>
+<p class="meta">每日大模型论文科普速递 · 2026-12-17</p>
+</main>
+</body>
+</html>
