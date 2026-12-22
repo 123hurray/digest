@@ -5,7 +5,35 @@
     <link>https://123hurray.github.io/digest/life/</link>
     <description>每天从主流生命科学 / 脑神经科学期刊新论文中挑选 1 篇，写成中文科普博文。事实以原论文核实，区分正式出版与预印状态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 08:50:09 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 08:51:40 +0800</lastBuildDate>
+    <item>
+      <title>胰腺癌沿神经生长为什么痛？支持细胞先被撑紧了</title>
+      <link>https://123hurray.github.io/digest/life/2026-12-22-life.html</link>
+      <guid isPermaLink="true">https://doi.org/10.1038/s41593-026-02532-5</guid>
+      <pubDate>Tue, 22 Dec 2026 08:51:37 +0800</pubDate>
+      <description><![CDATA[<h1>胰腺癌沿神经生长为什么痛？支持细胞先被撑紧了</h1>
+<p>胰腺导管腺癌有个很折磨人的特点，癌细胞会包绕和浸润周围神经，医学上叫神经周围侵犯，疼痛是主要并发症。痛觉信号由感觉神经元发出，问题在于谁先按下开关。这项研究指向神经的支持细胞，施万细胞。它们约占坐骨神经有核细胞的 40%，日常工作是维护长长的轴突。</p>
+<p>团队把胰腺癌细胞注入小鼠坐骨神经，模拟侵犯过程。第 7 到 21 天肿瘤在神经内生长，小鼠后爪变得轻触即退缩，还出现护爪的自发痛样行为，运动功能同时下降。肿瘤生长会把施万细胞的细胞膜撑紧。膜张力升高后，机械敏感通道 PIEZO1 打开，钙离子涌入细胞。施万细胞随即上调并释放一种信号蛋白 FGF9。FGF9 作用到感觉神经元表面的 FGFR1 和 FGFR3 受体上，引发碳酸酐酶上调，细胞内外 pH 平衡被扰动并趋于酸化。酸环境让质子敏感的 TRPV1 和酸敏感离子通道更容易激活，神经元于是过度兴奋，疼痛信号被放大。</p>
+<p>因果证据来自逐环节的阻断。选择性沉默或遗传删除施万细胞的 PIEZO1，机械痛觉过敏被预防或减轻。沉默施万细胞的 FGF9，注射抗 FGF9 单克隆抗体，或者沉默感觉神经元的 FGFR1 与 FGFR3，痛觉过敏和护爪行为也都减轻，沉默 FGFR2 则无效。这些干预在实验中不影响肿瘤生长，也不改善运动功能损伤。镇痛和抗肿瘤在这里是分开的两件事。</p>
+<p>人体证据来自 34 例接受胰十二指肠切除术的患者，平均年龄约 74 岁。被癌侵犯的神经里，施万细胞的 FGF9 水平高于未被侵犯的神经。肿瘤组织的 FGF9 水平与术前 0 到 10 分的疼痛评分正相关。方向和小鼠实验一致。</p>
+<p>边界要划清。完整因果链在小鼠坐骨神经注射模型与培养细胞中证明，注射模型复制不了胰腺癌在患者体内的完整病程。34 例人体部分是手术标本的探索性相关分析，没有预先的样本量计算，相关性证明不了 FGF9 在人体中导致疼痛。膜张力的测量作者自述仍属探索性。PIEZO1 与 FGF9 这条轴目前只是潜在治疗靶点，没有人体镇痛疗效和安全性数据。</p>
+<hr />
+<p>论文：Schwann cell PIEZO1 mediates pain from tumor perineural invasion through neuronal FGF receptor signaling</p>
+<p>作者：Matilde Marini、Elisa Bellantoni、Martina Chieca 等共 31 人，通讯作者 Francesco De Logu 与 Romina Nassini</p>
+<p>发表：2026 年 12 月 21 日，Nature Neuroscience（正式出版，开放获取）</p>
+<p>原文：https://doi.org/10.1038/s41593-026-02532-5</p>]]></description>
+      <content:encoded><![CDATA[<h1>胰腺癌沿神经生长为什么痛？支持细胞先被撑紧了</h1>
+<p>胰腺导管腺癌有个很折磨人的特点，癌细胞会包绕和浸润周围神经，医学上叫神经周围侵犯，疼痛是主要并发症。痛觉信号由感觉神经元发出，问题在于谁先按下开关。这项研究指向神经的支持细胞，施万细胞。它们约占坐骨神经有核细胞的 40%，日常工作是维护长长的轴突。</p>
+<p>团队把胰腺癌细胞注入小鼠坐骨神经，模拟侵犯过程。第 7 到 21 天肿瘤在神经内生长，小鼠后爪变得轻触即退缩，还出现护爪的自发痛样行为，运动功能同时下降。肿瘤生长会把施万细胞的细胞膜撑紧。膜张力升高后，机械敏感通道 PIEZO1 打开，钙离子涌入细胞。施万细胞随即上调并释放一种信号蛋白 FGF9。FGF9 作用到感觉神经元表面的 FGFR1 和 FGFR3 受体上，引发碳酸酐酶上调，细胞内外 pH 平衡被扰动并趋于酸化。酸环境让质子敏感的 TRPV1 和酸敏感离子通道更容易激活，神经元于是过度兴奋，疼痛信号被放大。</p>
+<p>因果证据来自逐环节的阻断。选择性沉默或遗传删除施万细胞的 PIEZO1，机械痛觉过敏被预防或减轻。沉默施万细胞的 FGF9，注射抗 FGF9 单克隆抗体，或者沉默感觉神经元的 FGFR1 与 FGFR3，痛觉过敏和护爪行为也都减轻，沉默 FGFR2 则无效。这些干预在实验中不影响肿瘤生长，也不改善运动功能损伤。镇痛和抗肿瘤在这里是分开的两件事。</p>
+<p>人体证据来自 34 例接受胰十二指肠切除术的患者，平均年龄约 74 岁。被癌侵犯的神经里，施万细胞的 FGF9 水平高于未被侵犯的神经。肿瘤组织的 FGF9 水平与术前 0 到 10 分的疼痛评分正相关。方向和小鼠实验一致。</p>
+<p>边界要划清。完整因果链在小鼠坐骨神经注射模型与培养细胞中证明，注射模型复制不了胰腺癌在患者体内的完整病程。34 例人体部分是手术标本的探索性相关分析，没有预先的样本量计算，相关性证明不了 FGF9 在人体中导致疼痛。膜张力的测量作者自述仍属探索性。PIEZO1 与 FGF9 这条轴目前只是潜在治疗靶点，没有人体镇痛疗效和安全性数据。</p>
+<hr />
+<p>论文：Schwann cell PIEZO1 mediates pain from tumor perineural invasion through neuronal FGF receptor signaling</p>
+<p>作者：Matilde Marini、Elisa Bellantoni、Martina Chieca 等共 31 人，通讯作者 Francesco De Logu 与 Romina Nassini</p>
+<p>发表：2026 年 12 月 21 日，Nature Neuroscience（正式出版，开放获取）</p>
+<p>原文：https://doi.org/10.1038/s41593-026-02532-5</p>]]></content:encoded>
+    </item>
     <item>
       <title>癫痫药为何失灵？一种代谢物堆在了钠通道的药位上</title>
       <link>https://123hurray.github.io/digest/life/2026-12-21-life.html</link>
