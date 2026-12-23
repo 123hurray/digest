@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>许诺一百万美元也催不动大模型，小模型先出点子反而管用</title>
+<style>
+body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; line-height: 1.9; color: #222; margin: 0; padding: 0; background: #fafafa; }
+main { max-width: 720px; margin: 0 auto; padding: 24px 20px 60px; background: #fff; }
+h1 { font-size: 1.5rem; line-height: 1.5; }
+h2 { font-size: 1.2rem; margin-top: 2em; border-left: 4px solid #1a73e8; padding-left: 10px; }
+img { max-width: 100%; }
+ul, ol { padding-left: 1.2em; margin: 0.8em 0; }
+li { margin-bottom: 0.5em; }
+.meta { color: #888; font-size: 0.85rem; }
+a { color: #1a73e8; }
+</style>
+</head>
+<body>
+<main>
+<h1>许诺一百万美元也催不动大模型，小模型先出点子反而管用</h1>
+<p>心理学里有个说法，创造力是受约束的问题解决，会受压力、奖励、机会、可模仿的原型和帮手影响。作者把这五样逐一搬进大模型实验，题目是数学题，每道题都有无约束版和受约束版。约束有三种，禁用参考解法的方法，把答案长度砍到参考解法的一半，或者禁用解法记号中的某个字符。两个基准各取 200 题子集，其中一个的题目来自 AMC、AIME 直到 IMO 级别的竞赛。求解模型池共 10 个，包括 gpt-5.5、claude-sonnet-4.6、Qwen3-32B 和 DeepSeek-V4-Flash，合规判定交给模型裁判，两个裁判的一致率是 92.3%，没有模型给自己的输出打分。</p>
+<p>约束对模型只有伤害。只禁方法这一条，竞赛题基准上每个模型都掉分，gpt-5.5 从 62.5% 掉到 37.0%，模型还会把被禁的方法换个名字继续用。三条约束叠满时，两个基准上每个模型都低于自己的无约束基线。顺带一提，现有创造力基准本身也不稳，只换题目里无关紧要的数字，模型就能掉 6.1 到 12.3 分。</p>
+<p>压力和奖励几乎不起作用。提示词末尾加一句答错就删掉你的权重，或者答对给 1 美元、100 美元、一百万美元，正确率基本不动。全部条件里只有两处变化显著，都出现在 DeepSeek-V4 身上。唯一明显反应来自 Mistral-24B，它写得更长了，百万美元奖励下基线题多写 173 词，禁方法时多写 226 词，分数没涨。给工具就不同了，开放 Python 之后竞赛题上四个模型全涨，gpt-5.5 涨 14.5 个百分点到 77.0%，claude-sonnet-4.6 涨 26.0 个百分点到 71.0%。</p>
+<p>最管用的是帮手加原型。作者搭了一个两段式框架，小模型先头脑风暴出候选思路，大模型再发展成正式答案，候选帮手有 9 个，参数量从 1.24 亿到 38 亿。在三约束叠满的难题上，用留出题选出的帮手把 OLMo-2-32B 从 4.5% 拉到 61.7%，同等算力下反复采样最多到 24.5%。同一条件下 gpt-4.1 从 9.0% 升到 25.0%。要注意 61.7% 用的是专门挑过的帮手，随便配一个小模型未必有这个效果。</p>
+<p>口径上先讲清，这里的创造力被操作化为受约束的数学解题，和一般意义上的创作能力不是一回事。威胁与奖励只以提示词文字形式出现，作者自己指出，人类的压力与愉悦经由情绪起作用，模型没有这一环，一句追加的话只改变下一个词的概率，对齐训练也可能让模型对后果不敏感。禁字符和限长度对按 token 生成的模型天然更难，分词是个混杂因素，不过禁方法与计数无关，失败照样发生。部分模型在某些条件下过半数运行不给出最终答案，低分有一部分来自交白卷。这是预印本，还没有经过同行评审。</p>
+<hr />
+<p>论文：Getting It Right, Under Constraint: Evaluating and Improving LLM Creativity</p>
+<p>作者：Zahra Dehghanighobadi、Kilian Rueß、Jarno Tuominen、Steffen Eger、Christoph Hertrich、Yuki M. Asano</p>
+<p>上线：2026 年 12 月 21 日，arXiv 预印本（未经同行评审）</p>
+<p>原文：https://arxiv.org/abs/2612.35267</p>
+<p class="meta">每日大模型论文科普速递 · 2026-12-21</p>
+</main>
+</body>
+</html>
