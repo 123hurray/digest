@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>让大模型改写去模糊算法，暗能量变化的证据弱了 0.5σ</title>
+<style>
+body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; line-height: 1.9; color: #222; margin: 0; padding: 0; background: #fafafa; }
+main { max-width: 720px; margin: 0 auto; padding: 24px 20px 60px; background: #fff; }
+h1 { font-size: 1.5rem; line-height: 1.5; }
+h2 { font-size: 1.2rem; margin-top: 2em; border-left: 4px solid #1a73e8; padding-left: 10px; }
+img { max-width: 100%; }
+ul, ol { padding-left: 1.2em; margin: 0.8em 0; }
+li { margin-bottom: 0.5em; }
+.meta { color: #888; font-size: 0.85rem; }
+a { color: #1a73e8; }
+</style>
+</head>
+<body>
+<main>
+<h1>让大模型改写去模糊算法，暗能量变化的证据弱了 0.5σ</h1>
+<p>早期宇宙的声波在星系分布中留下了一个特征尺度，天文学家拿它当标准尺，量不同距离上的星系分布就能读出宇宙的膨胀历史，这就是重子声学振荡。麻烦在于引力演化会把这把尺子的印记抹钝。星系在几十亿年里被引力拉着移动，分布里的峰变宽变矮。BAO 重建做的事是估计星系后来移动了多少，再把分布部分倒回更早的状态，让峰重新变锐。重建算法的好坏，直接决定尺子读数有多准。</p>
+<p>这次改算法的是大模型。作者搭了一个叫 MadEvolve 的进化式搜索框架，以人类设计的传统重建为起点，让大模型在物理动机的约束下不断改写算法，用模拟星系样本检验每一版的优劣。最后胜出的算法叫 TWIST，它换掉了平滑的方式，对巡天选择函数做了正则化，加入二阶潮汐项，还把位移场分两遍求解。搜索在带真实巡天几何形状的模拟样本上进行，验证换了独立样本。</p>
+<p>独立模拟里，TWIST 让各向同性 BAO 尺度参数的不确定度降低了 8% 到 11%，各向异性参数降低了 10% 到 14%。密度更高的周期性模拟里降幅最高到 25%，不过那个数字不能搬到真实数据上。把算法用到 DESI 第一批数据发布的亮红星系样本上，两个参数的约束分别最多收紧 12% 和 15%。作者说，据他们所知，这是首个由 AI 型 BAO 重建得到的宇宙学参数约束。</p>
+<p>读数变准之后，结论也跟着动了一点。把这组 BAO 测量与宇宙微波背景和超新星数据结合，对动力学暗能量，也就是暗能量随时间变化这类模型的偏好降低了 0.5σ，降到 2.0σ 到 3.3σ 之间，具体取决于采用哪一组超新星样本。变化主要来自 BAO 中心值的移动，误差棒变小只是次要因素。信号没有消失，只是弱了一截。还有一处约束反而变松了，只与宇宙微波背景结合时，中微子质量总和的上限放宽了 14%。</p>
+<p>这仍是预印本，尚未经过同行评审。真实数据只用了 DESI 第一批发布的亮红星系，换其他示踪体和更新的数据发布，结果还要再验。中心值移动驱动的变化尤其需要独立分析流程复核。这项工作眼下改变的是测量工具和证据强度，暗能量到底变不变，问题还开着。</p>
+<hr />
+<p>论文：MadEvolve: LLM-Optimized BAO Reconstruction and Cosmological Constraints from DESI DR1</p>
+<p>作者：Shihui Zang、Adrian E. Bayer、Moritz Münchmeyer</p>
+<p>发表：2026 年 12 月 22 日，arXiv 预印本（arXiv:2612.36655，未经同行评审）</p>
+<p>原文：https://arxiv.org/abs/2612.36655</p>
+<p class="meta">每日宇宙学论文科普速递 · 2026-12-22</p>
+</main>
+</body>
+</html>
