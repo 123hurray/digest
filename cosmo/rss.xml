@@ -5,7 +5,35 @@
     <link>https://123hurray.github.io/digest/cosmo/</link>
     <description>每天从主流宇宙学期刊新论文中挑选 1 篇，写成中文科普博文。事实以原论文核实，区分正式出版与预印状态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 08:50:01 +0800</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 08:50:38 +0800</lastBuildDate>
+    <item>
+      <title>1.4 亿个星系给宇宙称重，暗能量还是那个常数</title>
+      <link>https://123hurray.github.io/digest/cosmo/2026-12-25-cosmo.html</link>
+      <guid isPermaLink="true">https://journals.aps.org/prd/accepted/10.1103/nnlj-gyr2</guid>
+      <pubDate>Fri, 25 Dec 2026 08:50:17 +0800</pubDate>
+      <description><![CDATA[<h1>1.4 亿个星系给宇宙称重，暗能量还是那个常数</h1>
+<p>暗能量巡天（Dark Energy Survey，DES）用了六年时间，把南天约 5000 平方度的星系拍了个遍。这篇论文是它最终的宇宙学账本，12 月 23 日在 Physical Review D 正式发表，还被选为编辑推荐。预印本今年 1 月就已公开，这次的新意在于同行评审走完，数字正式落定。</p>
+<p>称重的方法靠弱引力透镜。前景的大质量结构会把背景星系的像微微拉歪，单个星系的歪斜测不出来，1.4 亿个源星系的形状统计合在一起，物质分布的图就显出来了。团队同时用了 900 万个透镜星系的位置，以及形状和位置的交叉相关，三种信号一起约束宇宙的物质含量和结构长大的速度。</p>
+<p>DES 单独给出的结果是，结构增长参数 S8 为 0.789 ± 0.012，物质密度参数 Ωm 为 0.333，上误差 0.023，下误差 0.028。S8 可以粗略理解为今天宇宙物质成团的程度。早期宇宙的微波背景预言的成团程度略高一些，两边在完整参数空间里相差 1.8 个标准差，只盯着 S8 一个数看，相差 2.6 个标准差。这个量级的差异值得继续追，离推翻标准模型还很远。</p>
+<p>把 DES 的全部暗能量探针合起来，再加上 DESI 的重子声学振荡、DES 自己的超新星、星系团计数和微波背景，得到作者所称迄今最紧的一组标准模型参数。S8 收紧到 0.806 ± 0.007 左右，Ωm 为 0.302 ± 0.003，哈勃常数对应的 h 为 0.683，中微子质量总和被压到 0.14 电子伏特以下，置信上限 95%。放开暗能量状态方程参数 w 自由拟合，得到 w 等于 −0.981，上误差 0.021，下误差 0.022。宇宙学常数对应的 −1 正好落在误差范围里，论文的原话是没有显著偏好超出标准模型。</p>
+<p>近两年演化暗能量的信号时不时冒头，这本六年账算下来，暗能量表现得依然像一个不随时间变的常数。S8 的那点差距还在桌上，下一代巡天的数据量更大，它要么长成新物理的入口，要么慢慢缩回误差里。</p>
+<hr />
+<p>论文：Dark Energy Survey year 6 results: Cosmological constraints from galaxy clustering and weak lensing</p>
+<p>作者：T. M. C. Abbott 等（DES Collaboration）</p>
+<p>发表：2026 年 12 月 23 日，Physical Review D 114, 123557，正式出版</p>
+<p>原文：https://journals.aps.org/prd/accepted/10.1103/nnlj-gyr2</p>]]></description>
+      <content:encoded><![CDATA[<h1>1.4 亿个星系给宇宙称重，暗能量还是那个常数</h1>
+<p>暗能量巡天（Dark Energy Survey，DES）用了六年时间，把南天约 5000 平方度的星系拍了个遍。这篇论文是它最终的宇宙学账本，12 月 23 日在 Physical Review D 正式发表，还被选为编辑推荐。预印本今年 1 月就已公开，这次的新意在于同行评审走完，数字正式落定。</p>
+<p>称重的方法靠弱引力透镜。前景的大质量结构会把背景星系的像微微拉歪，单个星系的歪斜测不出来，1.4 亿个源星系的形状统计合在一起，物质分布的图就显出来了。团队同时用了 900 万个透镜星系的位置，以及形状和位置的交叉相关，三种信号一起约束宇宙的物质含量和结构长大的速度。</p>
+<p>DES 单独给出的结果是，结构增长参数 S8 为 0.789 ± 0.012，物质密度参数 Ωm 为 0.333，上误差 0.023，下误差 0.028。S8 可以粗略理解为今天宇宙物质成团的程度。早期宇宙的微波背景预言的成团程度略高一些，两边在完整参数空间里相差 1.8 个标准差，只盯着 S8 一个数看，相差 2.6 个标准差。这个量级的差异值得继续追，离推翻标准模型还很远。</p>
+<p>把 DES 的全部暗能量探针合起来，再加上 DESI 的重子声学振荡、DES 自己的超新星、星系团计数和微波背景，得到作者所称迄今最紧的一组标准模型参数。S8 收紧到 0.806 ± 0.007 左右，Ωm 为 0.302 ± 0.003，哈勃常数对应的 h 为 0.683，中微子质量总和被压到 0.14 电子伏特以下，置信上限 95%。放开暗能量状态方程参数 w 自由拟合，得到 w 等于 −0.981，上误差 0.021，下误差 0.022。宇宙学常数对应的 −1 正好落在误差范围里，论文的原话是没有显著偏好超出标准模型。</p>
+<p>近两年演化暗能量的信号时不时冒头，这本六年账算下来，暗能量表现得依然像一个不随时间变的常数。S8 的那点差距还在桌上，下一代巡天的数据量更大，它要么长成新物理的入口，要么慢慢缩回误差里。</p>
+<hr />
+<p>论文：Dark Energy Survey year 6 results: Cosmological constraints from galaxy clustering and weak lensing</p>
+<p>作者：T. M. C. Abbott 等（DES Collaboration）</p>
+<p>发表：2026 年 12 月 23 日，Physical Review D 114, 123557，正式出版</p>
+<p>原文：https://journals.aps.org/prd/accepted/10.1103/nnlj-gyr2</p>]]></content:encoded>
+    </item>
     <item>
       <title>让大模型改写去模糊算法，暗能量变化的证据弱了 0.5σ</title>
       <link>https://123hurray.github.io/digest/cosmo/2026-12-24-cosmo.html</link>
