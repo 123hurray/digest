@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 先别替你拍板，先把后果说清楚</title>
+<style>
+body { font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; line-height: 1.9; color: #222; margin: 0; padding: 0; background: #fafafa; }
+main { max-width: 720px; margin: 0 auto; padding: 24px 20px 60px; background: #fff; }
+h1 { font-size: 1.5rem; line-height: 1.5; }
+h2 { font-size: 1.2rem; margin-top: 2em; border-left: 4px solid #1a73e8; padding-left: 10px; }
+img { max-width: 100%; }
+ul, ol { padding-left: 1.2em; margin: 0.8em 0; }
+li { margin-bottom: 0.5em; }
+.meta { color: #888; font-size: 0.85rem; }
+a { color: #1a73e8; }
+</style>
+</head>
+<body>
+<main>
+<h1>AI 先别替你拍板，先把后果说清楚</h1>
+<p>智能体执行事情越来越快，瓶颈慢慢挪到了决定该做什么。辞不辞职，搬不搬家，实验方案选哪一个，这类问题没有标准答案，偏好在每个人自己手里。这篇预印本训练模型的路子是让它预测每个行动的后果，用自然语言把后果讲清楚，拍板仍然留给人。</p>
+<p>训练素材来自真实决策。个人决策取自 Reddit 上的求助帖，发帖人后来更新了结局，公共决策取自新闻，科学决策取自期刊论文里的实验结果。每个案例平均配 2.7 道可验证的选择题。麻烦在于长篇预测没法直接判对错。作者的解法叫读者结果奖励（Reader Outcome Rewards，ROR），让一个读者模型只看这段预测去回答那些选择题，答对率就是奖励信号。预测写得越能帮人判断，分数越高。</p>
+<p>测试集用了 2026 年 10 月 1 日到 12 月 15 日的新样本，个人、公共和科学决策各 650 例，一共 1950 例，采集时间在模型训练完成之后。作者报告，后训练的模型规模最高到 5940 亿参数，预测后果的能力超过 Claude Opus 5.5 和 Gemini 4 Neon，成本约低 50 倍。训练后的一个 350 亿参数模型，在个人决策上超过全部前沿模型，公共决策上超过大多数。输出也变短了，更常提前说中最终结局，也更常给出其他结局的概率。代码、数据和权重都已开源。</p>
+<p>这些数字要按作者自报来读。基准和训练数据同源，属于自建数据集自测，50 倍的成本差是作者自己的口径。读者模型本身也是大模型，奖励信号存在被迎合的可能。个人决策样本偏向 Reddit 的英语社区，换个文化语境还灵不灵，没有验证。想法本身值得留意。把 AI 的工作从替你选，改成把每个选项的后果摊开，决定权就回到了人手里，模型的好坏也有了可测量的标尺。</p>
+<hr />
+<p>论文：Decision Assistants</p>
+<p>作者：Shashwat Goel、Shashwat Chandra、Advay Pal、Albert Catalan-Tatjer、Nikhil Chandak、Jonas Geiping</p>
+<p>发表：2026 年 12 月 22 日提交，arXiv 预印本（arXiv:2612.37771），未经同行评审</p>
+<p>原文：https://arxiv.org/abs/2612.37771</p>
+<p class="meta">每日大模型论文科普速递 · 2026-12-22</p>
+</main>
+</body>
+</html>
