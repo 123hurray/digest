@@ -5,7 +5,35 @@
     <link>https://123hurray.github.io/digest/astro/</link>
     <description>每天从主流天文期刊新论文中挑选 1 篇，写成中文科普博文。事实以原论文核实，区分正式出版与预印状态。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 08:50:38 +0800</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 08:49:15 +0800</lastBuildDate>
+    <item>
+      <title>每 6.45 小时闪一次的射电源，越看越像磁星</title>
+      <link>https://123hurray.github.io/digest/astro/2026-12-26-astro.html</link>
+      <guid isPermaLink="true">https://doi.org/10.1093/mnras/stag2486</guid>
+      <pubDate>Sat, 26 Dec 2026 08:49:11 +0800</pubDate>
+      <description><![CDATA[<h1>每 6.45 小时闪一次的射电源，越看越像磁星</h1>
+<p>脉冲星通常转得飞快，一圈几秒甚至几毫秒。ASKAP J1839−0756 完全是另一个节奏。它每 6.45 小时才闪一次射电脉冲，主脉冲之外还跟着一个中间脉冲，慢得让人怀疑它到底是不是中子星。这类天体叫长周期射电暂现源，它是已知周期最长的同类之一。候选解释摆在桌面上有两种。一种是磁星，磁场极强的中子星转得极慢。另一种是白矮星双星系统，靠双星的几何构型打出这种节拍。</p>
+<p>新研究是它的后续跟踪。团队从 2024 年 10 月盯到 2026 年 3 月，用多台射电望远镜在 744 到 3124 兆赫兹的频段上反复观测。流量密度先按指数衰减，从约 100 毫央斯基每波束降下来，随后稳定在约 10 毫央斯基每波束附近。降到大约原来的十分之一之后，它没有继续熄下去。较晚的观测时段里还出现过整段未探测到的间隔，活动时有时无，并非每个周期都稳定发亮。</p>
+<p>脉冲本身的性格倒是很稳定。约 1 吉赫兹处频谱很陡，谱指数小于 −2，低频亮得远胜高频。偏振比例超过 90%，光波的振动方向高度整齐。法拉第旋转量保持在 +216.0 弧度每平方米附近，变化不大。更长的观测基线也把周期钉得更准，23221.38 秒，误差只有 0.10 秒。周期变化率只测到上限，绝对值小于 1.2×10⁻⁸，确切的自转减慢速率还没有测出来。</p>
+<p>判别起源靠的是把这些观测和数值模拟对照。特定几何构型的白矮星双星确实能再现主脉冲加中间脉冲的样子，双星方案没有被排除。流量密度的指数衰减加上脉冲的偏振性质，再加上模拟结果，合起来把天平往磁星一侧推了一截。作者的结论留了分寸。证据更支持磁星，还谈不上证实。周期变化率只有上限，也推不出磁场强度和年龄的确定值。</p>
+<p>一个转一圈要六个多小时的中子星如果坐实，脉冲星的自转图景就得往慢的那一端再扩一截。接下来要看它衰减趋平之后还会不会再变，计时基线拉得越长，周期变化率越有机会从上限变成实测值。</p>
+<hr />
+<p>论文：A detailed investigation of the long-period radio transient ASKAP J1839–0756</p>
+<p>作者：Yu Wing Joshua Lee、Natalie Bowesman、Manisha Caleb、Tara Murphy、Iris de Ruiter、Joshua Pritchard、Natasha Hurley-Walker、Paz Beniamini、Dougal Dobie、Kelly Gourdji、Emil Lenc、Yuanming Wang</p>
+<p>发表：2026 年 12 月 24 日，Monthly Notices of the Royal Astronomical Society，Accepted Manuscript（已通过同行评审的接收稿，尚未完成排版）</p>
+<p>原文：https://doi.org/10.1093/mnras/stag2486</p>]]></description>
+      <content:encoded><![CDATA[<h1>每 6.45 小时闪一次的射电源，越看越像磁星</h1>
+<p>脉冲星通常转得飞快，一圈几秒甚至几毫秒。ASKAP J1839−0756 完全是另一个节奏。它每 6.45 小时才闪一次射电脉冲，主脉冲之外还跟着一个中间脉冲，慢得让人怀疑它到底是不是中子星。这类天体叫长周期射电暂现源，它是已知周期最长的同类之一。候选解释摆在桌面上有两种。一种是磁星，磁场极强的中子星转得极慢。另一种是白矮星双星系统，靠双星的几何构型打出这种节拍。</p>
+<p>新研究是它的后续跟踪。团队从 2024 年 10 月盯到 2026 年 3 月，用多台射电望远镜在 744 到 3124 兆赫兹的频段上反复观测。流量密度先按指数衰减，从约 100 毫央斯基每波束降下来，随后稳定在约 10 毫央斯基每波束附近。降到大约原来的十分之一之后，它没有继续熄下去。较晚的观测时段里还出现过整段未探测到的间隔，活动时有时无，并非每个周期都稳定发亮。</p>
+<p>脉冲本身的性格倒是很稳定。约 1 吉赫兹处频谱很陡，谱指数小于 −2，低频亮得远胜高频。偏振比例超过 90%，光波的振动方向高度整齐。法拉第旋转量保持在 +216.0 弧度每平方米附近，变化不大。更长的观测基线也把周期钉得更准，23221.38 秒，误差只有 0.10 秒。周期变化率只测到上限，绝对值小于 1.2×10⁻⁸，确切的自转减慢速率还没有测出来。</p>
+<p>判别起源靠的是把这些观测和数值模拟对照。特定几何构型的白矮星双星确实能再现主脉冲加中间脉冲的样子，双星方案没有被排除。流量密度的指数衰减加上脉冲的偏振性质，再加上模拟结果，合起来把天平往磁星一侧推了一截。作者的结论留了分寸。证据更支持磁星，还谈不上证实。周期变化率只有上限，也推不出磁场强度和年龄的确定值。</p>
+<p>一个转一圈要六个多小时的中子星如果坐实，脉冲星的自转图景就得往慢的那一端再扩一截。接下来要看它衰减趋平之后还会不会再变，计时基线拉得越长，周期变化率越有机会从上限变成实测值。</p>
+<hr />
+<p>论文：A detailed investigation of the long-period radio transient ASKAP J1839–0756</p>
+<p>作者：Yu Wing Joshua Lee、Natalie Bowesman、Manisha Caleb、Tara Murphy、Iris de Ruiter、Joshua Pritchard、Natasha Hurley-Walker、Paz Beniamini、Dougal Dobie、Kelly Gourdji、Emil Lenc、Yuanming Wang</p>
+<p>发表：2026 年 12 月 24 日，Monthly Notices of the Royal Astronomical Society，Accepted Manuscript（已通过同行评审的接收稿，尚未完成排版）</p>
+<p>原文：https://doi.org/10.1093/mnras/stag2486</p>]]></content:encoded>
+    </item>
     <item>
       <title>星际冰晒一晒，晒出 1359 种有机分子式</title>
       <link>https://123hurray.github.io/digest/astro/2026-12-25-astro.html</link>
